@@ -344,3 +344,39 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 @media (max-width:700px){.pillar .blk.intro{max-width:calc(100vw - 56px)}}
 .pillar .blk.intro{border-radius:0;overflow:visible}.pillar .intro .vid{border-radius:12px}
 .pillars-lead{margin-top:20px;max-width:68ch}
+
+/* =====================================================================
+   PILLAR PANELS v2: title + intro in the first column (thick green),
+   then a thin green rim around the video, photos and text boxes.
+   ===================================================================== */
+.pillar{padding:14px 0;margin:0 clamp(8px,2vw,24px) 28px}
+.pillar .track{padding:0 14px;gap:14px;scroll-padding:0 14px}
+.pillar .blk{height:500px}
+.pillar .intro-col{width:340px;background:transparent;box-shadow:none!important;display:flex;flex-direction:column;justify-content:center;padding:28px 24px 28px clamp(10px,2vw,34px);color:#EEF3EA;--moss:#A9B7A9}
+.pillar .intro-col h3{margin:0 0 24px}
+.pillar .intro-col .eyebrow{color:var(--canopy-300)}
+.pillar .intro-col p.say{margin:0;font:500 20px/30px var(--slab)}
+.pillar .intro-col .num{font-size:clamp(40px,3.4vw,50px);line-height:1;margin-bottom:6px}
+.pillar .intro-col .unit{font-size:14px;color:#A9B7A9}
+.pillar .blk.vid{width:560px;max-width:calc(100vw - 56px);border-radius:var(--r-lg);flex:none}
+.pillar .side{top:calc(50% - 26px)}
+@media (max-width:700px){
+  .pillar{padding:10px 0}
+  .pillar .track{padding:0 10px;gap:10px;scroll-padding:0 10px}
+  .pillar .blk{height:480px}
+  .pillar .intro-col{width:calc(100vw - 56px);padding:20px 12px}
+  .pillar .intro-col p.say{font-size:18px;line-height:27px}
+  .pillar .blk.vid{width:calc(100vw - 56px)}
+}
+/* PILLAR PANELS v2 fit fixes */
+.pillar .intro-col{width:420px;--canopy-300:#9ADCA6;overflow:hidden}
+.pillar .intro-col h3{font-size:clamp(30px,2.8vw,40px);overflow-wrap:anywhere}
+.pillar .intro-col h3 .no{display:block;margin-bottom:6px}
+.pillar .intro-col p.say{font-size:18px;line-height:27px}
+.pillar .intro-col .figs{margin-top:20px}
+@media (max-width:700px){
+  .pillar .intro-col{height:auto;min-height:480px;align-self:stretch}
+  .pillar .intro-col h3{font-size:30px}
+}
+.pillar .tbox{background:#F6F1E6}
+.pillar .intro-col{color:#F6F1E6}.pillar .intro-col h3{color:#F6F1E6}
