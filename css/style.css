@@ -404,3 +404,4 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .cap{padding:48px 20px 18px;font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#F6F1E6}
 .cap::before{content:"";display:block;width:24px;height:2px;background:#CAE260;margin-bottom:10px}
 .vcap small{font:500 10px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+.blk img[src*="glass-frog-diane"]{object-position:64% 50%}
