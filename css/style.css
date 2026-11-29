@@ -393,3 +393,4 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
   .pillar .blk.vid{width:calc(100vw - 56px)}
   .pillar .tbox{width:280px;padding:24px}
 }
+@media (max-width:700px){.pillar .tbox{width:300px;padding:22px}.pillar .tbox p{font-size:15px;line-height:23px}}
