@@ -37,7 +37,7 @@ window.WWN_CONTENT = {
     "c.close": "Close video", "c.play": "Play video", "c.soon": "Video coming soon",
 
     "p1.name": "Conservation",
-    "p1.intro": "We protect 310 hectares of lowland rainforest next to Barbilla National Park, forming a biological corridor between the lowlands and foothills.",
+    "p1.intro": "Our rainforest reserve lies right next to Barbilla National Park, forming a biological corridor between the lowlands and foothills.",
     "p1.fig1": "hectares protected", "p1.video": "The reserve",
     "p1.t1": "Rangers on the ground", "p1.p1": "Local rangers walk the trails of the reserve to watch over the forest and stop hunting and logging.",
     "p1.t2": "A corridor for wildlife", "p1.p2": "The reserve links to the national park, giving animals room to move between forest areas.",
@@ -153,7 +153,7 @@ window.WWN_CONTENT = {
     "c.close": "Cerrar video", "c.play": "Ver video", "c.soon": "Video próximamente",
 
     "p1.name": "Conservación",
-    "p1.intro": "Protegemos 310 hectáreas de bosque lluvioso de tierras bajas junto al Parque Nacional Barbilla, formando un corredor biológico entre las tierras bajas y las estribaciones.",
+    "p1.intro": "Nuestra reserva de bosque lluvioso se encuentra justo al lado del Parque Nacional Barbilla, formando un corredor biológico entre las tierras bajas y las estribaciones.",
     "p1.fig1": "hectáreas protegidas", "p1.video": "La reserva",
     "p1.t1": "Guardabosques en el terreno", "p1.p1": "Guardabosques locales recorren los senderos de la reserva para cuidar el bosque y evitar la caza y la tala.",
     "p1.t2": "Un corredor para la fauna", "p1.p2": "La reserva se conecta con el parque nacional y da espacio a los animales para moverse entre bosques.",
