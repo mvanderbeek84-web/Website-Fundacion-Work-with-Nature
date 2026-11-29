@@ -32,7 +32,7 @@ window.WWN_CONTENT = {
     "stat.ha": "hectares protected", "stat.trees": "trees planted", "stat.jobs": "local jobs",
     "stat.species": "species observed", "stat.kids": "kids inspired",
 
-    "pillars.eyebrow": "Our four pillars", "pillars.title": "What the foundation does",
+    "pillars.eyebrow": "Our four pillars", "pillars.title": "How we make an impact",
     "c.intro": "Introduction", "c.tap": "Tap to enlarge", "c.prev": "Previous", "c.next": "Next",
     "c.close": "Close video", "c.play": "Play video", "c.soon": "Video coming soon",
 
@@ -148,7 +148,7 @@ window.WWN_CONTENT = {
     "stat.ha": "hectáreas protegidas", "stat.trees": "árboles sembrados", "stat.jobs": "empleos locales",
     "stat.species": "especies observadas", "stat.kids": "niños inspirados",
 
-    "pillars.eyebrow": "Nuestros cuatro pilares", "pillars.title": "Lo que hace la fundación",
+    "pillars.eyebrow": "Nuestros cuatro pilares", "pillars.title": "Cómo generamos impacto",
     "c.intro": "Introducción", "c.tap": "Toca para ampliar", "c.prev": "Anterior", "c.next": "Siguiente",
     "c.close": "Cerrar video", "c.play": "Ver video", "c.soon": "Video próximamente",
 
