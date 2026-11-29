@@ -324,3 +324,7 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 @media (max-width:800px){
   .hero-fade{background:linear-gradient(0deg,var(--night-950) 12%,rgba(246,241,230,.74) 55%,rgba(246,241,230,.15) 100%)}
 }
+/* Bigger figures in the pillar introduction cards */
+.figs{flex-wrap:wrap;gap:16px 28px;margin-top:28px}
+.intro .num{font-size:clamp(40px,3.4vw,50px);line-height:1;margin-bottom:6px;letter-spacing:-.01em}
+.intro .unit{font-size:14px}
