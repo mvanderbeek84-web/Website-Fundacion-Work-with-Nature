@@ -10,7 +10,7 @@
   /* ---------- Review mode: ?review outlines every placeholder / draft text ---------- */
   if (/[?&]review\b/.test(location.search)) {
     var st = document.createElement('style');
-    st.textContent = '[data-todo]{outline:2px dashed #CAE260!important;outline-offset:2px}';
+    st.textContent = '[data-todo]{outline:2px dashed #D97706!important;outline-offset:2px}';
     document.head.appendChild(st);
   }
 

@@ -248,3 +248,79 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 /* Video switched off (settings.showVideos = false): still image only */
 .vid.vid-off{cursor:default}
 .vid.vid-off .play{display:none}
+
+/* =====================================================================
+   DAYLIGHT THEME
+   The foundation site is the light sister of the Barbilla tour site:
+   same Night Canopy colours and type, but on warm paper instead of night.
+   The dark forest tones come back in a few "dark islands" (pillar intro
+   blocks, donate band, footer, photo captions and pop-ups) to tie the two
+   sites together.
+   ===================================================================== */
+:root{
+  --night-950:#F6F1E6;   /* page: warm paper */
+  --night-900:#FFFDF8;   /* cards */
+  --night-800:#ECE5D5;   /* soft fills */
+  --night-700:#DDD4C1;   /* borders */
+  --night-600:#C5BBA5;   /* strong borders */
+  --mist:#15281B;        /* main text: deep forest */
+  --moss:#4E5F51;        /* secondary text */
+  --lichen:#6B796C;      /* muted text */
+  --canopy-300:#2E7A3D;  /* links */
+  --canopy-100:#1C4A27;  /* link hover */
+  --accent:#2E7A3D;      /* eyebrows, numbers, tags on light */
+  --focus:#2E7A3D;
+  --ink:#0B110D;
+}
+/* Dark islands: restore the original night tokens inside these */
+.intro,.donate-sec,.lightbox,.cap,.vcap,.site-footer{
+  --night-950:#0B110D;--night-900:#111A14;--night-800:#18241C;--night-700:#24342A;--night-600:#34473A;
+  --mist:#EEF3EA;--moss:#A9B7A9;--lichen:#7E8E80;--canopy-300:#9ADCA6;--canopy-100:#DDF3E1;
+  --accent:#CAE260;--focus:#CAE260;
+  color:var(--mist);
+}
+:focus-visible{outline-color:var(--focus)}
+.eyebrow,.pillar h3 .no,.tag,.lang [aria-current="true"]{color:var(--accent)}
+.intro-text .eyebrow{color:var(--canopy-300)}
+.skip{background:var(--canopy-600);color:#fff}
+.btn-p,.btn-p:hover,.size input:checked+span,.side{color:var(--ink)}
+.btn-g{background:rgba(255,253,248,.6)}
+.site-header{background:rgba(246,241,230,.88);border-bottom-color:var(--night-700)}
+.nav a:hover{color:var(--canopy-600)}
+
+/* Hero: light wash instead of night fade */
+.hero-fade{background:linear-gradient(90deg,var(--night-950) 0%,var(--night-950) 28%,rgba(246,241,230,.7) 37%,rgba(246,241,230,0) 54%),linear-gradient(0deg,var(--night-950) 0%,rgba(246,241,230,.88) 20%,rgba(246,241,230,0) 38%)}
+.fund{color:var(--canopy-600)}
+.shimmer{background-image:linear-gradient(100deg,var(--canopy-600) 0%,var(--canopy-600) 42%,#8FD49C 50%,var(--canopy-600) 58%,var(--canopy-600) 100%)}
+.hero .lead{color:var(--mist)}
+.stats{border-top-color:rgba(21,40,27,.15)}
+.motes i{background:#F4FFC2;box-shadow:0 0 12px 3px rgba(244,255,194,.7)}
+@media (max-width:800px){
+  .hero-fade{background:linear-gradient(0deg,var(--night-950) 12%,rgba(246,241,230,.82) 55%,rgba(246,241,230,.3) 100%)}
+}
+@media (prefers-reduced-motion:reduce){.shimmer{color:var(--canopy-600)}}
+
+/* Light surfaces */
+.tbox{background:var(--night-900);border:1px solid var(--night-700)}
+.tbox p{color:var(--moss)}
+.blk{box-shadow:0 1px 2px rgba(21,40,27,.06)}
+.card{box-shadow:0 1px 2px rgba(21,40,27,.05)}
+.tour:hover{border-color:var(--canopy)}
+.tour .go{color:var(--canopy-600)}
+.side{background:#FFFDF8;box-shadow:0 4px 16px rgba(21,40,27,.18)}
+.team{background:var(--night-800)}
+.num{color:var(--canopy)}
+.field{background:#FFFDF8}
+.field[aria-invalid="true"]{border-color:#B3412A}
+.err{color:#A23A24}
+
+/* Dark islands */
+.donate-sec{background:var(--canopy-900)}
+.donate-sec a:not(.btn){color:var(--canopy-300)}
+.site-footer{background:var(--canopy-900);border-top:0}
+.site-footer a:not(.btn){color:var(--canopy-300)}
+.lightbox{background:rgba(11,17,13,.94)}
+.footer-in img{background:#F6F1E6;padding:6px 10px;border-radius:var(--r-md);height:60px;box-sizing:content-box}
+@media (max-width:800px){
+  .hero-fade{background:linear-gradient(0deg,var(--night-950) 12%,rgba(246,241,230,.74) 55%,rgba(246,241,230,.15) 100%)}
+}
