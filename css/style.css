@@ -396,3 +396,4 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 @media (max-width:700px){.pillar .tbox{width:300px;padding:22px}.pillar .tbox p{font-size:15px;line-height:23px}}
 .pillar .intro-col h3{margin:0 0 26px}.pillar .intro-col .eyebrow{margin:0 0 10px}.pillar .intro-col .figs{margin-top:30px}.pillar .intro-col{padding-top:16px;padding-bottom:16px}
 .pillar .intro-col .eyebrow{margin-bottom:14px}
+.tbox h4:empty{display:none}
