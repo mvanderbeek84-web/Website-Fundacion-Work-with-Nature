@@ -380,3 +380,16 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 }
 .pillar .tbox{background:#F6F1E6}
 .pillar .intro-col{color:#F6F1E6}.pillar .intro-col h3{color:#F6F1E6}
+/* Lower pillar bars: emphasis on the intro column */
+.pillar .blk{height:380px}
+.pillar .intro-col{width:480px;padding:20px 28px 20px clamp(10px,2vw,34px)}
+.pillar .intro-col h3{margin:0 0 14px}
+.pillar .intro-col .figs{margin-top:16px}
+.pillar .blk.vid{width:520px}
+.pillar .tbox{width:320px;padding:28px}
+@media (max-width:700px){
+  .pillar .blk{height:360px}
+  .pillar .intro-col{width:calc(100vw - 56px);height:auto;min-height:360px;padding:20px 12px}
+  .pillar .blk.vid{width:calc(100vw - 56px)}
+  .pillar .tbox{width:280px;padding:24px}
+}
