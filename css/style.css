@@ -398,3 +398,5 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .pillar .intro-col .eyebrow{margin-bottom:14px}
 .tbox h4:empty{display:none}
 .pillar .intro-col .eyebrow{display:none}
+/* Film icon badge on pillar videos */
+.pillar .blk.vid::before{content:"";position:absolute;top:16px;left:16px;z-index:2;width:44px;height:44px;border-radius:var(--r-pill);background:#CAE260 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B110D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='6' width='14' height='12' rx='2'/%3E%3Cpath d='M16 10l6-4v12l-6-4z'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.3)}
