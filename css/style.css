@@ -244,3 +244,7 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .photo-lb figcaption{color:var(--moss);font-size:15px}
 .lb-nav{display:flex;gap:8px}
 @media (prefers-reduced-motion:reduce){.gal-rows{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.gal-track{animation:none}}
+
+/* Video switched off (settings.showVideos = false): still image only */
+.vid.vid-off{cursor:default}
+.vid.vid-off .play{display:none}

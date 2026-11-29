@@ -11,7 +11,9 @@ window.WWN_CONTENT = {
     adoptUrlEs: "https://www.adoptrainforest.com",
     pricePerM2: 2.5,
     // Where the pillar videos are looked for, in this order. Copy the four *-720p.mp4 files into assets\video\ before putting the site online.
-    videoFolders: ["assets/video/", "../web-video/"]
+    videoFolders: ["assets/video/", "../web-video/"],
+    // false = show only the still image of each pillar video (no video files needed, e.g. for Cloudflare Pages).
+    showVideos: false
   },
 
   en: {
@@ -32,7 +34,7 @@ window.WWN_CONTENT = {
 
     "pillars.eyebrow": "Our four pillars", "pillars.title": "What the foundation does",
     "c.intro": "Introduction", "c.tap": "Tap to enlarge", "c.prev": "Previous", "c.next": "Next",
-    "c.close": "Close video", "c.play": "Play video",
+    "c.close": "Close video", "c.play": "Play video", "c.soon": "Video coming soon",
 
     "p1.name": "Conservation",
     "p1.intro": "We protect 310 hectares of lowland rainforest next to Barbilla National Park, so the forest and its wildlife can stay.",
@@ -148,7 +150,7 @@ window.WWN_CONTENT = {
 
     "pillars.eyebrow": "Nuestros cuatro pilares", "pillars.title": "Lo que hace la fundación",
     "c.intro": "Introducción", "c.tap": "Toca para ampliar", "c.prev": "Anterior", "c.next": "Siguiente",
-    "c.close": "Cerrar video", "c.play": "Ver video",
+    "c.close": "Cerrar video", "c.play": "Ver video", "c.soon": "Video próximamente",
 
     "p1.name": "Conservación",
     "p1.intro": "Protegemos 310 hectáreas de bosque lluvioso junto al Parque Nacional Barbilla, para que el bosque y su fauna se queden.",

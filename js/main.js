@@ -124,6 +124,14 @@
     document.body.style.overflow = '';
     if (opener) opener.focus();
   }
+  if (S.showVideos === false) {
+    $$('[data-video]').forEach(function (btn) {
+      btn.classList.add('vid-off'); btn.disabled = true; btn.removeAttribute('aria-haspopup');
+      var sm = $('.vcap small', btn); if (sm) sm.setAttribute('data-i18n', 'c.soon');
+      var sr = $('.sr-only', btn); if (sr) sr.remove();
+      btn.removeAttribute('data-video');
+    });
+  }
   $$('[data-video]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (!lb) return;
