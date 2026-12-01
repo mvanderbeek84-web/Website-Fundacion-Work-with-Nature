@@ -119,11 +119,11 @@ window.WWN_CONTENT = {
     "blog.page": "All stories from the field", "blog.back": "← Back to the main page",
 
     "lib.eyebrow": "Library", "lib.title": "Reports & research", "lib.all": "Full library →",
-    "lib.d1": "[Annual report 2025]", "lib.d2": "[Species inventory]", "lib.d3": "[Field guide]",
+    "lib.d1": "Species List", "lib.d2": "Map Reserve", "lib.d3": "Research Reports",
     "lib.page": "Reports, research and field guides",
 
     "don.eyebrow": "Support us", "don.title": "Adopt a piece of rainforest",
-    "don.lead": "Every square metre you adopt through Adopt Rainforest helps keep the forest standing. You can also give monthly or donate once.",
+    "don.lead": "Every square metre you adopt through Adopt Rainforest helps keep the reserve growing. You can give periodically or donate once. You'll receive a personalized certificate for yourself or as a gift to someone else.",
     "don.ha": "hectares protected", "don.trees": "trees planted", "don.jobs": "local jobs (10 permanent, 8 occasional)",
     "don.choose": "How many square metres?", "don.cta": "Adopt {m} m² · €{eur}",
     "don.fine": "€2.50 per m² · via Adopt Rainforest",
@@ -246,11 +246,11 @@ window.WWN_CONTENT = {
     "blog.page": "Todas las historias desde el campo", "blog.back": "← Volver a la página principal",
 
     "lib.eyebrow": "Biblioteca", "lib.title": "Informes e investigación", "lib.all": "Biblioteca completa →",
-    "lib.d1": "[Informe anual 2025]", "lib.d2": "[Inventario de especies]", "lib.d3": "[Guía de campo]",
+    "lib.d1": "Lista de especies", "lib.d2": "Mapa de la reserva", "lib.d3": "Informes de investigación",
     "lib.page": "Informes, investigación y guías de campo",
 
     "don.eyebrow": "Apóyenos", "don.title": "Adopte un pedazo de bosque",
-    "don.lead": "Cada metro cuadrado que usted adopta por medio de Adopt Rainforest ayuda a mantener el bosque en pie. También puede donar cada mes o hacer una donación única.",
+    "don.lead": "Cada metro cuadrado que usted adopta por medio de Adopt Rainforest ayuda a que la reserva siga creciendo. Puede donar de forma periódica o hacer una donación única. Recibirá un certificado personalizado para usted o para regalárselo a otra persona.",
     "don.ha": "hectáreas protegidas", "don.trees": "árboles sembrados", "don.jobs": "empleos locales (10 permanentes, 8 ocasionales)",
     "don.choose": "¿Cuántos metros cuadrados?", "don.cta": "Adopte {m} m² · €{eur}",
     "don.fine": "€2,50 por m² · por medio de Adopt Rainforest",
