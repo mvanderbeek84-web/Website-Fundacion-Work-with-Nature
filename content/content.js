@@ -33,7 +33,7 @@ window.WWN_CONTENT = {
     "stat.species": "species observed", "stat.kids": "kids inspired",
 
     "pillars.eyebrow": "Our goals", "pillars.title": "How we make an impact",
-    "pillars.lead": "At Fundación Work with Nature, we strongly believe that you protect nature together, with friends, neighbors, enthusiasts, kids and partners. Nature conservation touches many different aspects of society, so when all those come together, we create something powerful. Our integrated approach is based on four main pillars, which we'll explain here.",
+    "pillars.lead": "At Fundación Work with Nature, we strongly believe that you protect nature together, with friends, neighbors, enthusiasts, kids and partners. Nature conservation touches many different aspects of society, so when all those come together, we create something powerful. Our integrated approach is based on four main goals, which we'll explain here.",
     "c.intro": "Introduction", "c.tap": "Tap to enlarge", "c.prev": "Previous", "c.next": "Next",
     "c.close": "Close video", "c.play": "Play video", "c.soon": "Video coming soon",
 
@@ -170,7 +170,7 @@ window.WWN_CONTENT = {
     "stat.species": "especies observadas", "stat.kids": "niños inspirados",
 
     "pillars.eyebrow": "Nuestros objetivos", "pillars.title": "Cómo generamos impacto",
-    "pillars.lead": "En la Fundación Work with Nature creemos firmemente que la naturaleza se protege en conjunto: con amigos, vecinos, entusiastas, niños y aliados. La conservación de la naturaleza abarca muchos aspectos de la sociedad; cuando todos ellos se unen, creamos algo poderoso. Nuestro enfoque integral se basa en cuatro pilares principales, que le explicamos a continuación.",
+    "pillars.lead": "En la Fundación Work with Nature creemos firmemente que la naturaleza se protege en conjunto: con amigos, vecinos, entusiastas, niños y aliados. La conservación de la naturaleza abarca muchos aspectos de la sociedad; cuando todos ellos se unen, creamos algo poderoso. Nuestro enfoque integral se basa en cuatro objetivos principales, que le explicamos a continuación.",
     "c.intro": "Introducción", "c.tap": "Toque para ampliar", "c.prev": "Anterior", "c.next": "Siguiente",
     "c.close": "Cerrar video", "c.play": "Ver video", "c.soon": "Video próximamente",
 
