@@ -14,11 +14,37 @@
     document.head.appendChild(st);
   }
 
+  /* ---------- Map: Google Maps only loads after a click ---------- */
+  $$('[data-map-load]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = btn.parentNode, f = document.createElement('iframe');
+      f.src = box.getAttribute('data-map-src');
+      f.title = tr('con.map'); f.setAttribute('data-i18n-title', 'con.map');
+      f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      f.setAttribute('allowfullscreen', '');
+      box.replaceChild(f, btn);
+    });
+  });
+
+  /* ---------- Hero background video ---------- */
+  (function () {
+    var v = document.getElementById('heroVideo'), btn = document.getElementById('heroPause');
+    if (!v) return;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (reduce || saveData) return; // the still photo stays
+    v.src = 'assets/video/hero-loop-' + (Math.max(screen.width, screen.height) * (window.devicePixelRatio || 1) > 1600 && window.innerWidth > 700 ? '1080p' : '720p') + '.mp4';
+    v.addEventListener('playing', function () { v.classList.add('on'); if (btn) btn.hidden = false; });
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+    if (btn) btn.addEventListener('click', function () {
+      if (v.paused) { v.play(); btn.setAttribute('aria-pressed', 'false'); } else { v.pause(); btn.setAttribute('aria-pressed', 'true'); }
+    });
+  })();
+
   /* ---------- Language (EN / ES) ---------- */
   var lang = 'en';
   try { lang = localStorage.getItem('wwn-lang') || ''; } catch (e) {}
   if (!lang) lang = /^es\b/i.test(navigator.language || '') ? 'es' : 'en';
-  if (!C[lang]) lang = 'en';
+  if (lang !== 'en' && lang !== 'es') lang = 'en';
 
   function tr(key) { var d = C[lang] || {}; return key in d ? d[key] : (C.en[key] || ''); }
   function fmt(n) { return lang === 'es' ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : Number(n).toLocaleString('en-US'); }
@@ -244,7 +270,7 @@
       if (bad.length) { document.getElementById(bad[0][0]).focus(); return; }
       var note = $('#formNote'); note.hidden = false;
       if (!S.contactEmail) { note.textContent = tr('con.noMail'); return; }
-      var name = form.name.value.trim(), body = form.message.value.trim() + '\n\n' + name + ' <' + form.email.value.trim() + '>';
+      var name = document.getElementById('f-name').value.trim().slice(0, 100), body = document.getElementById('f-msg').value.trim().slice(0, 1500) + '\n\n' + name + ' <' + document.getElementById('f-email').value.trim().slice(0, 254) + '>';
       location.href = 'mailto:' + S.contactEmail + '?subject=' + encodeURIComponent('Website: ' + name) + '&body=' + encodeURIComponent(body);
       note.textContent = tr('con.ok');
     });

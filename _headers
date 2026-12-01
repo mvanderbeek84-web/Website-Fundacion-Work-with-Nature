@@ -1,0 +1,14 @@
+# Security and caching headers for Cloudflare Pages / Workers static assets.
+# Ignored by hosts that do not support this file (GitHub Pages uses the meta tag in each page instead).
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# Photos, fonts, videos and logos: browsers may keep them for a day
+/assets/*
+  Cache-Control: public, max-age=86400

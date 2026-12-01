@@ -10,11 +10,10 @@
 <meta property="og:description" content="Fundación Work with Nature protects and restores the Caribbean lowland rainforest of Costa Rica together with local communities: 310 hectares protected and 40,353 trees planted.">
 <meta property="og:image" content="assets/img/hero-macaws.jpg">
 <link rel="icon" href="assets/logos/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@500&family=Roboto+Slab:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.classList.remove('no-js')</script>
+<script src="js/early.js"></script>
 <script src="content/content.js" defer></script>
 <script src="js/main.js" defer></script>
 <link rel="preload" as="image" href="assets/img/hero-macaws.jpg" fetchpriority="high">
@@ -36,7 +35,8 @@
 </header>
 <main id="main">
 <section id="top" class="hero" aria-labelledby="heroTitle">
-<div class="hero-photo"><img src="assets/img/hero-macaws.jpg" alt="Two great green macaws flying over the rainforest" data-i18n-alt="hero.alt" width="2000" height="1333" fetchpriority="high"></div>
+<div class="hero-photo"><img class="hero-still" src="assets/video/hero-loop-poster.jpg" alt="A red heliconia flower in the shade of the rainforest" data-i18n-alt="hero.alt" width="1920" height="1080" fetchpriority="high"><video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+<button type="button" class="hero-pause" id="heroPause" hidden aria-pressed="false" aria-label="Pause or play the background video" data-i18n-aria="hero.pause"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="ico-play" d="M8 5v14l11-7z"/></svg></button>
 <div class="hero-fade" aria-hidden="true"></div>
 <div class="motes" aria-hidden="true"><i style="left:58%;top:30%;animation-delay:0s"></i><i style="left:72%;top:62%;animation-delay:2.5s"></i><i style="left:84%;top:40%;animation-delay:5s"></i><i style="left:66%;top:78%;animation-delay:7s"></i><i style="left:91%;top:22%;animation-delay:3.5s"></i><i style="left:48%;top:55%;animation-delay:9s"></i></div>
 <div class="wrap hero-in">
@@ -195,7 +195,7 @@
 <div class="wrap">
 <p class="eyebrow" data-i18n="tours.eyebrow">Visit us</p><h2 class="h2" id="tours-h" style="margin-bottom:40px" data-i18n="tours.title">Tours at Work with Nature</h2>
 <div class="tours-grid">
-<a href="https://website-ecotourism-wwn.mvanderbeek84.workers.dev/" data-tours class="card tour reveal" data-todo><img src="assets/img/tour-barbilla.jpg" alt="Visit Barbilla National Park" data-i18n-alt="tours.t1" width="1200" height="800" loading="lazy" decoding="async"><div class="body"><h3 data-i18n="tours.t1">Visit Barbilla National Park</h3><p data-i18n="tours.p1">National Park Barbilla, sector Matina</p><span class="go" data-i18n="tours.go">Book on the tour site →</span></div></a>
+<a href="https://website-ecotourism-wwn.mvanderbeek84.workers.dev/" data-tours target="_blank" rel="noopener" class="card tour reveal"><img src="assets/img/tour-barbilla.jpg" alt="Visit Barbilla National Park" data-i18n-alt="tours.t1" width="1200" height="800" loading="lazy" decoding="async"><div class="body"><h3 data-i18n="tours.t1">Visit Barbilla National Park</h3><p data-i18n="tours.p1">National Park Barbilla, sector Matina</p><span class="go" data-i18n="tours.go">Book on the tour site →</span></div></a>
 <div class="card tour-next reveal"><h3 style="margin:0;font:700 22px var(--slab);color:var(--mist)" data-i18n="tours.next">More tours coming soon</h3><p style="margin:0" data-todo data-i18n="tours.nextp">Night tours and birdwatching are in the works.</p></div>
 </div>
 </div>
@@ -226,18 +226,18 @@
 <div class="wrap">
 <p class="eyebrow" data-i18n="part.eyebrow">Partners</p><h2 class="h2" id="part-h" data-i18n="part.title">Working together</h2><p class="lead" style="margin-top:16px" data-i18n="part.lead">We protect the forest together with universities, foundations, companies, travel organizations and our neighbors.</p>
 <div class="partner-grid">
-<a class="partner reveal" href="https://www.adoptrainforest.com" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/adopt-rainforest.png" alt="Adopt Rainforest" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l1">Fundraising partner</span></a>
+<a class="partner reveal" href="https://www.adoptrainforest.com" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/adopt-rainforest.png" alt="Adopt Rainforest" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l1">Sister organization</span></a>
 <a class="partner reveal" href="https://www.visitcostarica.com/where-to-go/protected-areas/barbilla-national-park" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/barbilla.png" alt="Parque Nacional Barbilla" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l2">Neighboring national park</span></a>
 <div class="partner reveal"><span class="p-mark"><img src="assets/logos/tapa-tours.jpg" alt="Tapa Tours" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l3">Local nature guides</span></div>
 <a class="partner reveal" href="https://www.uu.nl/en" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/utrecht-university.svg" alt="Utrecht University" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l4">University · Netherlands</span></a>
 <a class="partner reveal" href="https://biologia.ucr.ac.cr" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/ucr-biologia.png" alt="Escuela de Biología" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l5">Universidad de Costa Rica</span></a>
-<a class="partner reveal" href="https://www.tuicarefoundation.com" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/tui-care-foundation.svg" alt="TUI Care Foundation" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l6">Foundation</span></a>
+<a class="partner reveal" href="https://www.tuicarefoundation.com" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/tui-care-foundation.svg" alt="TUI Care Foundation" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l6">Project partner</span></a>
 <a class="partner reveal" href="https://treesforall.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/trees-for-all.svg" alt="Trees for All" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l7">Reforestation</span></a>
-<a class="partner reveal" href="https://www.greenchoice.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/greenchoice.svg" alt="Greenchoice" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l8">Company · Netherlands</span></a>
+<a class="partner reveal" href="https://www.greenchoice.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/greenchoice.svg" alt="Greenchoice" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l8">Dutch partner</span></a>
 <div class="partner reveal"><span class="p-mark"><span class="p-name">ASADA San Miguel</span></span><span class="p-label" data-i18n="part.l9">Community water board</span></div>
 <a class="partner reveal" href="https://ecoletravel.com" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/ecole-travel.png" alt="Ecole Travel" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l10">Travel</span></a>
 <a class="partner reveal" href="https://www.betterplaces.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/better-places.png" alt="Better Places" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l11">Travel</span></a>
-<a class="partner reveal" href="https://www.edventure-reizen.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/edventure.svg" alt="EdVenture" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l12">Travel agency · Netherlands</span></a>
+<a class="partner reveal" href="https://www.edventure-reizen.nl" target="_blank" rel="noopener"><span class="p-mark"><img src="assets/logos/edventure.svg" alt="EdVenture" loading="lazy" decoding="async"></span><span class="p-label" data-i18n="part.l12">Travel</span></a>
 </div>
 </div>
 </section>
@@ -259,18 +259,22 @@
 </section>
 
 <section id="contact" class="section" aria-labelledby="con-h">
-<div class="wrap contact-in">
-<div class="contact-copy"><p class="eyebrow" data-i18n="con.eyebrow">Contact</p><h2 class="h2" id="con-h" data-i18n="con.title">Get in touch</h2><p class="lead" style="margin-top:20px" data-i18n="con.lead">Questions about a visit, volunteering, research or a partnership? Send us a message.</p><p class="contact-lines" data-i18n-html="con.lines"><a href="mailto:info@work-with-nature.com">info@work-with-nature.com</a> · <a href="tel:+50660826565">+506 6082 6565</a> · <a href="https://wa.me/50660826565" target="_blank" rel="noopener">WhatsApp</a><br>San Miguel de Matina, Matina, Limón, Costa Rica</p>
-<div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2852.2867148599034!2d-83.34915881487129!3d10.02911700113175!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa73b4438944d97%3A0x451742155a2fad1a!2sWork%20with%20Nature%20CR!5e1!3m2!1sen!2scr!4v1796165048134!5m2!1sen!2scr" title="Map: Work with Nature in San Miguel de Matina" data-i18n-title="con.map" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
-<form class="card form" id="contactForm" novalidate>
+<div class="wrap">
+<div class="contact-head"><p class="eyebrow" data-i18n="con.eyebrow">Contact</p><h2 class="h2" id="con-h" data-i18n="con.title">Get in touch</h2><p class="lead" data-i18n="con.lead">Questions about a visit, research or a partnership? Send us a message.</p></div>
+<aside class="study-note" aria-labelledby="study-h"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><div><div class="st-txt"><p class="st-t" id="study-h" data-i18n="con.studyT">Internship or volunteering?</p><p class="st-p" data-i18n="con.studyP">Please do not use this form. All questions about internships and volunteering are handled by Study the Rainforest.</p></div><a class="btn btn-p st-go" href="https://www.studytherainforest.com" target="_blank" rel="noopener"><span data-i18n="con.studyGo">Go to studytherainforest.com</span> <span aria-hidden="true">→</span></a></div></aside>
+<div class="contact-grid">
+<form class="card form" id="contactForm" method="post" action="#contact" novalidate>
+<h3 class="form-t" data-i18n="con.formT">Send us a message</h3>
 <div class="form-row">
-<div><label class="label" for="f-name" data-i18n="con.name">Name</label><input class="field" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name" aria-live="polite"></div></div>
-<div><label class="label" for="f-email" data-i18n="con.email">Email</label><input class="field" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><div class="err" id="e-email" aria-live="polite"></div></div>
+<div><label class="label" for="f-name" data-i18n="con.name">Name</label><input class="field" id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-name"><div class="err" id="e-name" aria-live="polite"></div></div>
+<div><label class="label" for="f-email" data-i18n="con.email">Email</label><input class="field" id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="e-email"><div class="err" id="e-email" aria-live="polite"></div></div>
 </div>
-<div><label class="label" for="f-msg" data-i18n="con.msg">Message</label><textarea class="field" id="f-msg" name="message" rows="5" required aria-describedby="e-msg" style="resize:vertical"></textarea><div class="err" id="e-msg" aria-live="polite"></div></div>
+<div><label class="label" for="f-msg" data-i18n="con.msg">Message</label><textarea class="field" id="f-msg" name="message" rows="5" maxlength="1500" required aria-describedby="e-msg" style="resize:vertical"></textarea><div class="err" id="e-msg" aria-live="polite"></div></div>
 <button type="submit" class="btn btn-p" data-i18n="con.send">Send message</button>
 <p class="form-note" id="formNote" aria-live="polite" hidden></p>
 </form>
+<div class="card contact-card"><h3 class="form-t" data-i18n="con.dT">Contact details</h3><ul class="cd-list"><li><span class="cd-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><span class="cd-k" data-i18n="con.kEmail">Email</span><a class="cd-v" href="mailto:info@work-with-nature.com">info@work-with-nature.com</a></div></li><li><span class="cd-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><span class="cd-k" data-i18n="con.kPhone">Phone</span><a class="cd-v" href="tel:+50660826565">+506 6082 6565</a></div></li><li><span class="cd-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span><div><span class="cd-k" data-i18n="con.kWa">WhatsApp</span><a class="cd-v" href="https://wa.me/50660826565" target="_blank" rel="noopener"><span data-i18n="con.waGo">Chat with us on WhatsApp</span> <span aria-hidden="true">↗</span></a></div></li><li><span class="cd-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><span class="cd-k" data-i18n="con.kAddr">Address</span><span class="cd-v cd-addr">San Miguel de Matina, Matina,<br>Limón, Costa Rica</span></div></li></ul><div class="map" data-map-src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2852.2867148599034!2d-83.34915881487129!3d10.02911700113175!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa73b4438944d97%3A0x451742155a2fad1a!2sWork%20with%20Nature%20CR!5e1!3m2!1sen!2scr!4v1796165048134!5m2!1sen!2scr"><button type="button" class="map-load" data-map-load><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="ml-t" data-i18n="con.mapShow">Show map</span><span class="ml-s" data-i18n="con.mapNote">Loads Google Maps</span></button></div></div>
+</div>
 </div>
 </section>
 </main>
@@ -280,7 +284,7 @@
 <div class="foot-logos"><img src="assets/logos/work-with-nature.png" alt="Fundación Work with Nature" width="800" height="595" loading="lazy"><a href="https://www.adoptrainforest.com" data-adopt target="_blank" rel="noopener" aria-label="Adopt Rainforest, our partner (opens their website)" data-i18n-aria="brand.ar"><img class="ar" src="assets/logos/adopt-rainforest.png" alt="Adopt Rainforest" width="829" height="200" loading="lazy"></a></div>
 <p class="foot-contact" data-i18n-html="con.lines"><a href="mailto:info@work-with-nature.com">info@work-with-nature.com</a> · <a href="tel:+50660826565">+506 6082 6565</a> · <a href="https://wa.me/50660826565" target="_blank" rel="noopener">WhatsApp</a><br>San Miguel de Matina, Matina, Limón, Costa Rica</p>
 <div class="footer-links"><span data-i18n-html="foot.social"><a href="https://www.instagram.com/adoptrainforest/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/adopteerregenwoud" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@adoptrainforest" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@adoptrainforest" target="_blank" rel="noopener">TikTok</a></span></div>
-<p data-i18n="foot.copy" data-year>© 2026 Fundación Work with Nature · In partnership with Adopt Rainforest</p>
+<p><span data-i18n="foot.copy" data-year>© 2026 Fundación Work with Nature · In partnership with Adopt Rainforest</span> · <a class="foot-legal" href="privacy.html" data-i18n="priv.link">Privacy &amp; disclaimer</a></p>
 </div>
 </footer>
 

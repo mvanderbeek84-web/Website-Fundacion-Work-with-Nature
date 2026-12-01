@@ -1,4 +1,12 @@
 /* Fundación Work with Nature · Night Canopy design system */
+/* Fonts are stored on this site (assets/fonts, Apache 2.0 licence), so no font requests go to Google */
+@font-face{font-family:"Roboto";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/roboto-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-style:normal;font-weight:500;font-display:swap;src:url("../assets/fonts/roboto-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/roboto-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto Slab";font-style:normal;font-weight:500;font-display:swap;src:url("../assets/fonts/roboto-slab-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto Slab";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/roboto-slab-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto Slab";font-style:normal;font-weight:800;font-display:swap;src:url("../assets/fonts/roboto-slab-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto Mono";font-style:normal;font-weight:500;font-display:swap;src:url("../assets/fonts/roboto-mono-latin-500-normal.woff2") format("woff2")}
 :root{
   --night-950:#0B110D;--night-900:#111A14;--night-800:#18241C;--night-700:#24342A;--night-600:#34473A;
   --canopy:#4BBC60;--fern:#39B54A;--lime:#CAE260;
@@ -492,3 +500,65 @@ a.partner:hover,a.partner:focus-visible{border-color:var(--canopy-600);transform
 .ph-item:hover img,.ph-item:focus-visible img{transform:scale(1.04)}
 @media (max-width:1000px){.ph-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){.ph-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+/* Privacy & disclaimer page */
+.legal{max-width:760px}
+.legal .updated{color:var(--moss);font-size:14px;margin:0 0 8px}
+.legal h2{font:700 22px/30px var(--slab);margin:36px 0 8px}
+.legal p,.legal li{color:var(--moss);line-height:1.7}
+.legal ul{padding-left:20px;margin:0}
+.legal li{margin-bottom:8px}
+.legal a{color:var(--canopy-600)}
+.site-footer a.foot-legal{color:inherit;text-decoration:underline}
+/* Hero background video (Conservation (1), heliconia + hummingbird), still photo underneath */
+.hero-photo .hero-still{animation:none;object-position:62% 50%;filter:none}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;opacity:0;transition:opacity 1.2s var(--ease)}
+.hero-video.on{opacity:1}
+.hero-photo::after{display:none}
+.hero-pause{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,32px);z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid rgba(246,241,230,.45);background:rgba(11,17,13,.45);color:#F6F1E6;display:grid;place-items:center;cursor:pointer}
+.hero-pause[hidden]{display:none}
+.hero-pause .ico-play{display:none}
+.hero-pause[aria-pressed="true"] .ico-play{display:inline}
+.hero-pause[aria-pressed="true"] .ico-pause{display:none}
+.hero-pause:hover,.hero-pause:focus-visible{background:rgba(11,17,13,.7)}
+@media (max-width:700px){.hero-pause{top:84px;bottom:auto}}
+/* Map placeholder: Google Maps loads only after a click */
+.map-load{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:0;cursor:pointer;color:#15281B;background:linear-gradient(135deg,#E9E2D2,#DDE8D8);font:inherit}
+.map-load svg{color:var(--canopy-600);margin-bottom:4px}
+.map-load .ml-t{font:700 17px/24px var(--slab)}
+.map-load .ml-s{font:500 10px/15px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#4E5F51}
+.map-load:hover,.map-load:focus-visible{background:linear-gradient(135deg,#E2DAC7,#D3E2CD)}
+.no-js #contactForm{display:none}
+/* Contact: internships and volunteering go to Study the Rainforest */
+.study-note{display:flex;gap:16px;align-items:flex-start;margin-top:28px;padding:20px 22px;border-radius:var(--r-lg);background:#0F2A16;color:#F6F1E6;border-left:4px solid #CAE260}
+.study-note svg{flex:none;color:#CAE260;margin-top:2px}
+.study-note p{margin:0}
+.study-note .st-t{font:700 19px/26px var(--slab);color:#F6F1E6}
+.study-note .st-p{margin-top:6px;font-size:15px;line-height:23px;color:#C9D4C9}
+.study-note .st-go{margin-top:14px;height:44px;padding:0 20px;font-size:15px}
+/* Contact section v2: header, internship banner, form + details card */
+#contact .contact-head{max-width:720px}
+#contact .contact-head .lead{margin-top:16px}
+#contact .study-note{margin-top:32px;align-items:center}
+#contact .study-note>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;flex:1}
+#contact .study-note .st-txt{flex:1 1 360px}
+#contact .study-note .st-go{margin-top:0;flex:none}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:stretch}
+.contact-grid .form{padding:32px}
+.form-t{margin:0;font:700 22px/30px var(--slab);color:var(--ink,#15281B)}
+.contact-card{padding:32px;display:flex;flex-direction:column;gap:20px}
+.cd-list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.cd-list li{display:flex;gap:14px;align-items:flex-start}
+.cd-ico{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#E3EBDD;color:var(--canopy-600,#2E7A3D)}
+.cd-k{display:block;font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#4E5F51}
+.cd-v{display:inline-block;margin-top:2px;font-size:16px;line-height:24px;color:#15281B;overflow-wrap:anywhere}
+a.cd-v{color:var(--canopy-600,#2E7A3D);font-weight:500;text-decoration:none}
+a.cd-v:hover,a.cd-v:focus-visible{text-decoration:underline}
+.contact-card .map{margin-top:auto;max-height:none;aspect-ratio:16/9}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:600px){
+ #contact .study-note{align-items:flex-start;padding:18px}
+ #contact .study-note .st-go{width:100%;justify-content:center}
+ .contact-grid .form,.contact-card{padding:22px}
+}
+.contact-grid .form>div:has(#f-msg){flex:1;display:flex;flex-direction:column}
+.contact-grid .form #f-msg{flex:1;min-height:140px}
