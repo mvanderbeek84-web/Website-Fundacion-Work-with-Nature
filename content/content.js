@@ -54,7 +54,7 @@ window.WWN_CONTENT = {
     "p2.t2": "A living laboratory", "p2.p2": "Macaw Conservation, Tree Frog breeding habitats, Bat Communities, Rainforest Development, and so much more. Research topics cover every layer of the forest!",
     "p2.t3": "Students in the field", "p2.p3": "We receive students year-round to work on their thesis or practical training, anywhere from secondary vocational education, to applied sciences and academic education or as a volunteer. Anyone can help us understand the rainforest better.",
     "p2.c1": "Climbing a tree to check a nest box", "p2.c2": "The research station from above",
-    "p2.c3": "Research traps along a trail", "p2.c4": "A lizard on a branch at night",
+    "p2.c3": "An artificial breeding pond for tree frogs", "p2.c4": "A lizard on a branch at night",
     "p2.c5": "Reticulated glass frogs", "p2.c6": "Glass frog close-up",
 
     "p3.name": "Social impact",
@@ -171,7 +171,7 @@ window.WWN_CONTENT = {
     "p2.t2": "Un laboratorio vivo", "p2.p2": "Conservación de lapas, hábitats de reproducción de ranas arborícolas, comunidades de murciélagos, desarrollo del bosque lluvioso y mucho más. ¡Los temas de investigación abarcan todas las capas del bosque!",
     "p2.t3": "Estudiantes en el campo", "p2.p3": "Recibimos estudiantes durante todo el año para realizar su tesis o práctica profesional, desde la educación técnica secundaria hasta la educación superior técnica y universitaria, o como voluntarios. ¡Cualquier persona puede ayudarnos a comprender mejor el bosque lluvioso!",
     "p2.c1": "Subiendo a un árbol para revisar una caja nido", "p2.c2": "La estación de investigación desde el aire",
-    "p2.c3": "Trampas de investigación junto a un sendero", "p2.c4": "Una lagartija en una rama de noche",
+    "p2.c3": "Un estanque artificial de reproducción para ranas arborícolas", "p2.c4": "Una lagartija en una rama de noche",
     "p2.c5": "Ranas de vidrio reticuladas", "p2.c6": "Rana de vidrio de cerca",
 
     "p3.name": "Impacto social",
