@@ -18,6 +18,7 @@ window.WWN_CONTENT = {
 
   en: {
     "meta.title": "Fundación Work with Nature · Protecting Costa Rica's rainforest",
+    "meta.vid": "All videos · Fundación Work with Nature", "meta.pho": "All photos · Fundación Work with Nature", "meta.priv": "Privacy & disclaimer · Fundación Work with Nature", "meta.lib": "Reports & research · Fundación Work with Nature", "nav.aria": "Main",
     "skip": "Skip to content",
     "nav.pillars": "Our goals", "nav.gallery": "Gallery", "nav.team": "Team", "nav.tours": "Tours", "nav.cams": "Videos", "nav.blog": "Blog",
     "nav.library": "Library", "nav.contact": "Contact", "nav.donate": "Donate", "nav.menu": "Menu",
@@ -177,6 +178,7 @@ window.WWN_CONTENT = {
 
   es: {
     "meta.title": "Fundación Work with Nature · Protegiendo el bosque lluvioso de Costa Rica",
+    "meta.vid": "Todos los videos · Fundación Work with Nature", "meta.pho": "Todas las fotos · Fundación Work with Nature", "meta.priv": "Privacidad y aviso legal · Fundación Work with Nature", "meta.lib": "Informes e investigación · Fundación Work with Nature", "nav.aria": "Principal",
     "skip": "Ir al contenido",
     "nav.pillars": "Nuestros objetivos", "nav.gallery": "Galería", "nav.team": "Equipo", "nav.tours": "Tours", "nav.cams": "Videos", "nav.blog": "Blog",
     "nav.library": "Biblioteca", "nav.contact": "Contacto", "nav.donate": "Donar", "nav.menu": "Menú",
