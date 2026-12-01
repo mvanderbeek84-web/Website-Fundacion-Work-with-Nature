@@ -75,7 +75,7 @@ window.WWN_CONTENT = {
     "p4.t3": "Enrichment planting", "p4.p3": "We also restore existing forest, for example by planting tree species that were extracted in the past. Slow-growing species that were selectively logged need some help to re-establish a population.",
     "p4.c1": "Planting a young tree", "p4.c2": "Planting in the forest",
     "p4.c3": "Planting Manu Negro", "p4.c4": "Planting a seedling inside the forest",
-    "p4.c5": "A young tree taking root in old pasture", "p4.c6": "More than 40,000 trees planted already", "p4.c7": "Young trees after 1.5 years",
+    "p4.c5": "Enrichment planting", "p4.c6": "More than 40,000 trees planted already", "p4.c7": "Young trees after 1.5 years",
 
     "gal.eyebrow": "Gallery", "gal.title": "Life in the forest",
     "gal.lead": "A few of the animals and locations you can find in and around the reserve. All the images and video on this website were taken right here in our nature reserve. Click on a photo to enlarge it.",
@@ -192,7 +192,7 @@ window.WWN_CONTENT = {
     "p4.t3": "Siembra de enriquecimiento", "p4.p3": "También restauramos el bosque existente, por ejemplo sembrando especies de árboles que fueron extraídas en el pasado. Las especies de crecimiento lento que se talaron de forma selectiva necesitan ayuda para restablecer sus poblaciones.",
     "p4.c1": "Sembrando un árbol joven", "p4.c2": "Sembrando en el bosque",
     "p4.c3": "Sembrando manú negro", "p4.c4": "Sembrando una plántula dentro del bosque",
-    "p4.c5": "Un árbol joven echando raíces en un antiguo potrero", "p4.c6": "Más de 40.000 árboles sembrados hasta ahora", "p4.c7": "Árboles jóvenes después de año y medio",
+    "p4.c5": "Siembra de enriquecimiento", "p4.c6": "Más de 40.000 árboles sembrados hasta ahora", "p4.c7": "Árboles jóvenes después de año y medio",
 
     "gal.eyebrow": "Galería", "gal.title": "La vida en el bosque",
     "gal.lead": "Algunos de los animales y lugares que puede encontrar en la reserva y sus alrededores. Todas las imágenes y videos de este sitio web fueron tomados aquí mismo, en nuestra reserva natural. Haga clic en una foto para ampliarla.",
