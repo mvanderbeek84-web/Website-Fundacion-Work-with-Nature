@@ -124,7 +124,7 @@ window.WWN_CONTENT = {
 
     "don.eyebrow": "Support us", "don.title": "Adopt a piece of rainforest",
     "don.lead": "Every square metre you adopt through Adopt Rainforest helps keep the reserve growing. You can give periodically or donate once. You'll receive a personalized certificate for yourself or as a gift to someone else.",
-    "don.ha": "hectares protected", "don.trees": "trees planted", "don.jobs": "local jobs (10 permanent, 8 occasional)",
+    "don.m2": "3,100,000 m²", "don.m2l": "protected already",
     "don.choose": "How many square metres?", "don.cta": "Adopt {m} m² · €{eur}",
     "don.fine": "€2.50 per m² · via Adopt Rainforest",
     "don.other": "[Other ways to give: bank transfer, monthly gift, company partnership.]",
@@ -251,7 +251,7 @@ window.WWN_CONTENT = {
 
     "don.eyebrow": "Apóyenos", "don.title": "Adopte un pedazo de bosque",
     "don.lead": "Cada metro cuadrado que usted adopta por medio de Adopt Rainforest ayuda a que la reserva siga creciendo. Puede donar de forma periódica o hacer una donación única. Recibirá un certificado personalizado para usted o para regalárselo a otra persona.",
-    "don.ha": "hectáreas protegidas", "don.trees": "árboles sembrados", "don.jobs": "empleos locales (10 permanentes, 8 ocasionales)",
+    "don.m2": "3.100.000 m²", "don.m2l": "ya protegidos",
     "don.choose": "¿Cuántos metros cuadrados?", "don.cta": "Adopte {m} m² · €{eur}",
     "don.fine": "€2,50 por m² · por medio de Adopt Rainforest",
     "don.other": "[Otras formas de dar: transferencia, donación mensual, alianza con empresas.]",

@@ -448,3 +448,7 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .lightbox.lb-portrait .lb-video{aspect-ratio:9/16;max-height:80vh;width:auto;margin:0 auto}
 @media (max-width:1100px){.film-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.film-track::-webkit-scrollbar{display:none}.film{flex:0 0 clamp(170px,42vw,240px);scroll-snap-align:start}}
 @media (max-width:700px){.film-panel{padding:10px}.film-track{gap:10px}}
+/* Footer: WWN + Adopt Rainforest logos */
+.foot-logos{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-logos a{display:flex}
+.footer-in .foot-logos img.ar{height:30px;padding:21px 14px}
