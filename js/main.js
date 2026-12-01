@@ -125,11 +125,26 @@
       if (next) next.disabled = track.scrollLeft >= max;
     };
     var go = function (dir) {
-      var blocks = $$('.blk', track), left = track.scrollLeft, pad = parseFloat(getComputedStyle(track).paddingLeft) || 0, target = null;
+      var blocks = $$('.blk', track), left = goal !== null ? goal : track.scrollLeft, pad = parseFloat(getComputedStyle(track).paddingLeft) || 0, target = null;
       if (dir > 0) { for (var i = 0; i < blocks.length; i++) { var x = blocks[i].offsetLeft - pad; if (x > left + 8) { target = x; break; } } }
       else { for (var j = blocks.length - 1; j >= 0; j--) { var y = blocks[j].offsetLeft - pad; if (y < left - 8) { target = y; break; } } }
       if (target === null) target = dir > 0 ? track.scrollWidth : 0;
-      track.scrollTo({ left: target, behavior: reduce ? 'auto' : 'smooth' });
+      glide(Math.max(0, Math.min(target, track.scrollWidth - track.clientWidth)));
+    };
+    /* Gentle glide (ease in-out, about 0.8 s) instead of the browser's quick snap */
+    var anim = 0, goal = null;
+    var glide = function (to) {
+      if (reduce) { track.scrollLeft = to; return; }
+      cancelAnimationFrame(anim);
+      var from = track.scrollLeft, dist = to - from, t0 = performance.now();
+      var dur = Math.min(1000, Math.max(650, Math.abs(dist) * 1.2));
+      goal = to; track.style.scrollSnapType = 'none';
+      var tick = function (now) {
+        var t = Math.min(1, (now - t0) / dur), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        track.scrollLeft = from + dist * e;
+        if (t < 1) anim = requestAnimationFrame(tick); else { goal = null; track.style.scrollSnapType = ''; }
+      };
+      anim = requestAnimationFrame(tick);
     };
     [prev, next].forEach(function (b) { if (b) b.addEventListener('click', function () { go(+b.getAttribute('data-dir')); }); });
     track.addEventListener('keydown', function (e) {
