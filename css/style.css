@@ -587,3 +587,14 @@ a.cd-v:hover,a.cd-v:focus-visible{text-decoration:underline}
 .skip{background:#2A6F38}
 .footer-in p{color:#9AA99C}
 .vid .vcap small{color:#DCE5DC}
+/* Hero readability over the video: wider paper wash behind the text, halo on the big title and figures */
+.hero-fade{background:
+  linear-gradient(90deg,var(--night-950) 0%,var(--night-950) 30%,rgba(246,241,230,.9) 42%,rgba(246,241,230,.55) 56%,rgba(246,241,230,0) 72%),
+  linear-gradient(0deg,var(--night-950) 0%,rgba(246,241,230,.92) 22%,rgba(246,241,230,.5) 34%,rgba(246,241,230,0) 46%)}
+.hero h1,.hero .stats dd{filter:drop-shadow(0 0 14px rgba(246,241,230,.85)) drop-shadow(0 0 3px rgba(246,241,230,.9))}
+.hero .shimmer{color:#24692F;background-image:linear-gradient(100deg,#24692F 0%,#24692F 42%,#7FD08E 50%,#24692F 58%,#24692F 100%)}
+.hero .stats dt{color:#3E4F42}
+@media (max-width:800px){
+  .hero-fade{background:linear-gradient(0deg,var(--night-950) 10%,rgba(246,241,230,.86) 40%,rgba(246,241,230,.8) 100%)}
+}
+@media (max-width:700px){.hero-pause{top:auto;bottom:16px}}
