@@ -78,7 +78,7 @@ window.WWN_CONTENT = {
     "p4.c5": "Planting with a shovel", "p4.c6": "Matambú, before", "p4.c7": "Young forest today",
 
     "gal.eyebrow": "Gallery", "gal.title": "Life in the forest",
-    "gal.lead": "A few of the animals and places you can find in and around the reserve. Click a photo to see it large.",
+    "gal.lead": "A few of the animals and locations you can find in and around the reserve. All the images and video on this website were taken right here in our nature reserve. Click on a photo to enlarge it.",
     "gal.close": "Close photo", "gal.prev": "Previous photo", "gal.next": "Next photo",
     "gal.img-5520": "Red-eyed tree frogs on a leaf",
     "gal.z9a6235": "Two great green macaws in flight",
@@ -195,7 +195,7 @@ window.WWN_CONTENT = {
     "p4.c5": "Sembrando con pala", "p4.c6": "Matambú, antes", "p4.c7": "El bosque joven hoy",
 
     "gal.eyebrow": "Galería", "gal.title": "La vida en el bosque",
-    "gal.lead": "Algunos de los animales y lugares que puede encontrar en la reserva y sus alrededores. Haga clic en una foto para verla en grande.",
+    "gal.lead": "Algunos de los animales y lugares que puede encontrar en la reserva y sus alrededores. Todas las imágenes y videos de este sitio web fueron tomados aquí mismo, en nuestra reserva natural. Haga clic en una foto para ampliarla.",
     "gal.close": "Cerrar foto", "gal.prev": "Foto anterior", "gal.next": "Foto siguiente",
     "gal.img-5520": "Ranas calzonudas sobre una hoja",
     "gal.z9a6235": "Dos lapas verdes en vuelo",
