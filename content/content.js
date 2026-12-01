@@ -100,6 +100,8 @@ window.WWN_CONTENT = {
     "tours.next": "More tours coming soon", "tours.nextp": "Night tours and birdwatching are in the works.",
 
     "team.eyebrow": "The people", "team.title": "Our team",
+    "team.n1": "Hurben", "team.r1": "Guide", "team.n2": "Memo", "team.r2": "Ranger", "team.n3": "Denis", "team.r3": "Ranger",
+    "team.n4": "Gerald", "team.r4": "Guide", "team.n5": "Maarten", "team.r5": "Biologist", "team.n6": "Eric", "team.r6": "Guard",
     "team.name": "[Name]", "team.role": "[Role]",
 
     "blog.eyebrow": "From the field", "blog.title": "Latest stories", "blog.all": "All stories →",
@@ -217,6 +219,8 @@ window.WWN_CONTENT = {
     "tours.next": "Pronto más tours", "tours.nextp": "Estamos preparando tours nocturnos y de observación de aves.",
 
     "team.eyebrow": "Las personas", "team.title": "Nuestro equipo",
+    "team.n1": "Hurben", "team.r1": "Guía", "team.n2": "Memo", "team.r2": "Guardabosques", "team.n3": "Denis", "team.r3": "Guardabosques",
+    "team.n4": "Gerald", "team.r4": "Guía", "team.n5": "Maarten", "team.r5": "Biólogo", "team.n6": "Eric", "team.r6": "Guarda",
     "team.name": "[Nombre]", "team.role": "[Función]",
 
     "blog.eyebrow": "Desde el campo", "blog.title": "Últimas historias", "blog.all": "Todas las historias →",

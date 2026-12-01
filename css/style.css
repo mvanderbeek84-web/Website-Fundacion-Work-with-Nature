@@ -427,3 +427,6 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .gal-panel .gal-track{gap:14px}
 .gal-panel .gal-item{background:#4A2F22}
 @media (max-width:700px){.gal-panel{padding:10px 0}.gal-panel .gal-rows,.gal-panel .gal-track{gap:10px}}
+/* Team: placeholder cards for people still to be added */
+.person-tbd .ph{aspect-ratio:4/5;border-radius:var(--r-lg);background:var(--night-800);border:2px dashed var(--night-600);display:flex;align-items:center;justify-content:center;color:var(--night-600)}
+.person-tbd h3,.person-tbd p{color:var(--lichen)}
