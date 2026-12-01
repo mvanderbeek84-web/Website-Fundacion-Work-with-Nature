@@ -177,14 +177,14 @@
   }
 
   /* ---------- Photo gallery: click a photo to see it large ---------- */
-  var galRows = $('.gal-rows'), plb = $('#photoLb');
+  var galRows = $('[data-gallery]'), plb = $('#photoLb');
   if (galRows && plb) {
     var gal = JSON.parse(galRows.getAttribute('data-gallery') || '[]'), gi = 0, galOpener = null;
     var plbImg = $('#plbImg'), plbCap = $('#plbCap');
     var showPhoto = function (i) {
       gi = (i + gal.length) % gal.length;
-      var f = gal[gi], cap = tr('gal.' + f);
-      plbImg.src = 'assets/img/gallery/' + f + '-l.jpg'; plbImg.alt = cap; plbCap.textContent = cap;
+      var f = gal[gi], isGal = typeof f === 'string', cap = tr(isGal ? 'gal.' + f : f[1]);
+      plbImg.src = isGal ? 'assets/img/gallery/' + f + '-l.jpg' : f[0]; plbImg.alt = cap; plbCap.textContent = cap;
     };
     var closePlb = function () {
       if (plb.open && plb.close) plb.close(); else plb.removeAttribute('open');

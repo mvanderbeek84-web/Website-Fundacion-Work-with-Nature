@@ -77,7 +77,8 @@ window.WWN_CONTENT = {
     "p4.c3": "Planting Manu Negro", "p4.c4": "Planting a seedling inside the forest",
     "p4.c5": "Pilón seedling", "p4.c6": "More than 40,000 trees planted already", "p4.c7": "Young trees after 1.5 years",
 
-    "gal.eyebrow": "Gallery", "gal.title": "Life in the forest",
+    "gal.eyebrow": "Gallery", "gal.title": "Life in the forest", "gal.all": "All photos →",
+    "pho.page": "All photos", "pho.lead": "Photos from our nature reserve and our work. Click a photo to enlarge it.",
     "gal.lead": "A few of the animals and locations you can find in and around the reserve. All the images and video on this website were taken right here in our nature reserve. Click on a photo to enlarge it.",
     "gal.close": "Close photo", "gal.prev": "Previous photo", "gal.next": "Next photo",
     "gal.img-5520": "Red-eyed tree frogs on a leaf",
@@ -214,7 +215,8 @@ window.WWN_CONTENT = {
     "p4.c3": "Sembrando manú negro", "p4.c4": "Sembrando una plántula dentro del bosque",
     "p4.c5": "Plántula de pilón", "p4.c6": "Más de 40.000 árboles sembrados hasta ahora", "p4.c7": "Árboles jóvenes después de año y medio",
 
-    "gal.eyebrow": "Galería", "gal.title": "La vida en el bosque",
+    "gal.eyebrow": "Galería", "gal.title": "La vida en el bosque", "gal.all": "Todas las fotos →",
+    "pho.page": "Todas las fotos", "pho.lead": "Fotos de nuestra reserva natural y de nuestro trabajo. Haga clic en una foto para ampliarla.",
     "gal.lead": "Algunos de los animales y lugares que puede encontrar en la reserva y sus alrededores. Todas las imágenes y videos de este sitio web fueron tomados aquí mismo, en nuestra reserva natural. Haga clic en una foto para ampliarla.",
     "gal.close": "Cerrar foto", "gal.prev": "Foto anterior", "gal.next": "Foto siguiente",
     "gal.img-5520": "Ranas calzonudas sobre una hoja",
