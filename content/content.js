@@ -4,8 +4,8 @@
    Open the site with ?review at the end of the address to see all TODO items outlined. */
 window.WWN_CONTENT = {
   settings: {
-    contactEmail: "",            // TODO: foundation email address, used by the contact form
-    whatsapp: "",                // TODO: e.g. "+506 0000 0000"
+    contactEmail: "info@work-with-nature.com",   // used by the contact form
+    whatsapp: "+506 6082 6565",
     toursUrl: "https://website-ecotourism-wwn.mvanderbeek84.workers.dev/",
     adoptUrl: "https://www.adoptrainforest.com",
     adoptUrlEs: "https://www.adoptrainforest.com",
@@ -131,7 +131,7 @@ window.WWN_CONTENT = {
 
     "con.eyebrow": "Contact", "con.title": "Get in touch",
     "con.lead": "Questions about a visit, volunteering, research or a partnership? Send us a message.",
-    "con.lines": "[Email] · [WhatsApp]<br>[Address, Costa Rica]",
+    "con.lines": "<a href=\"mailto:info@work-with-nature.com\">info@work-with-nature.com</a> · <a href=\"tel:+50660826565\">+506 6082 6565</a><br>San Miguel de Matina, Matina, Limón, Costa Rica",
     "con.name": "Name", "con.email": "Email", "con.msg": "Message", "con.send": "Send message",
     "con.errName": "Add your name so we know who to reply to.",
     "con.errEmail": "Add an email address like name@example.com.",
@@ -258,7 +258,7 @@ window.WWN_CONTENT = {
 
     "con.eyebrow": "Contacto", "con.title": "Escríbanos",
     "con.lead": "¿Preguntas sobre una visita, voluntariado, investigación o una alianza? Envíenos un mensaje.",
-    "con.lines": "[Correo] · [WhatsApp]<br>[Dirección, Costa Rica]",
+    "con.lines": "<a href=\"mailto:info@work-with-nature.com\">info@work-with-nature.com</a> · <a href=\"tel:+50660826565\">+506 6082 6565</a><br>San Miguel de Matina, Matina, Limón, Costa Rica",
     "con.name": "Nombre", "con.email": "Correo", "con.msg": "Mensaje", "con.send": "Enviar mensaje",
     "con.errName": "Escriba su nombre para saber a quién responderle.",
     "con.errEmail": "Escriba un correo como nombre@ejemplo.com.",
