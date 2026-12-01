@@ -417,3 +417,4 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .vcap::before{content:"";display:block;width:24px;height:2px;background:#CAE260;margin-bottom:10px}
 .vcap small{font:500 10px/16px var(--mono);letter-spacing:.14em;color:#A9B7A9;margin-top:2px}
 @media (min-width:701px){.pillar .tbox{width:360px}}
+.blk img[src*="research-1"]{object-position:46% 50%}
