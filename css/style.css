@@ -459,3 +459,6 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 /* Footer contact details */
 .footer-in p.foot-contact{font-size:14px;line-height:24px;color:#F6F1E6}
 .footer-in .foot-contact a{color:#F6F1E6}
+/* Nav labels stay on one line */
+.nav a{white-space:nowrap}
+@media (min-width:1081px) and (max-width:1280px){.nav{gap:18px}}

@@ -19,7 +19,7 @@ window.WWN_CONTENT = {
   en: {
     "meta.title": "Fundación Work with Nature · Protecting Costa Rica's rainforest",
     "skip": "Skip to content",
-    "nav.pillars": "Pillars", "nav.gallery": "Gallery", "nav.team": "Team", "nav.tours": "Tours", "nav.blog": "Blog",
+    "nav.pillars": "Our goals", "nav.gallery": "Gallery", "nav.team": "Team", "nav.tours": "Tours", "nav.blog": "Blog",
     "nav.library": "Library", "nav.contact": "Contact", "nav.donate": "Donate", "nav.menu": "Menu",
     "nav.lang": "Español",
     "brand.home": "Fundación Work with Nature, back to top",
@@ -32,7 +32,7 @@ window.WWN_CONTENT = {
     "stat.ha": "hectares protected", "stat.trees": "trees planted", "stat.jobs": "local jobs",
     "stat.species": "species observed", "stat.kids": "kids inspired",
 
-    "pillars.eyebrow": "Our four pillars", "pillars.title": "How we make an impact",
+    "pillars.eyebrow": "Our goals", "pillars.title": "How we make an impact",
     "pillars.lead": "At Fundación Work with Nature, we strongly believe that you protect nature together, with friends, neighbors, enthusiasts, kids and partners. Nature conservation touches many different aspects of society, so when all those come together, we create something powerful. Our integrated approach is based on four main pillars, which we'll explain here.",
     "c.intro": "Introduction", "c.tap": "Tap to enlarge", "c.prev": "Previous", "c.next": "Next",
     "c.close": "Close video", "c.play": "Play video", "c.soon": "Video coming soon",
@@ -146,7 +146,7 @@ window.WWN_CONTENT = {
   es: {
     "meta.title": "Fundación Work with Nature · Protegiendo el bosque lluvioso de Costa Rica",
     "skip": "Ir al contenido",
-    "nav.pillars": "Pilares", "nav.gallery": "Galería", "nav.team": "Equipo", "nav.tours": "Tours", "nav.blog": "Blog",
+    "nav.pillars": "Nuestros objetivos", "nav.gallery": "Galería", "nav.team": "Equipo", "nav.tours": "Tours", "nav.blog": "Blog",
     "nav.library": "Biblioteca", "nav.contact": "Contacto", "nav.donate": "Donar", "nav.menu": "Menú",
     "nav.lang": "English",
     "brand.home": "Fundación Work with Nature, volver arriba",
@@ -159,7 +159,7 @@ window.WWN_CONTENT = {
     "stat.ha": "hectáreas protegidas", "stat.trees": "árboles sembrados", "stat.jobs": "empleos locales",
     "stat.species": "especies observadas", "stat.kids": "niños inspirados",
 
-    "pillars.eyebrow": "Nuestros cuatro pilares", "pillars.title": "Cómo generamos impacto",
+    "pillars.eyebrow": "Nuestros objetivos", "pillars.title": "Cómo generamos impacto",
     "pillars.lead": "En la Fundación Work with Nature creemos firmemente que la naturaleza se protege en conjunto: con amigos, vecinos, entusiastas, niños y aliados. La conservación de la naturaleza abarca muchos aspectos de la sociedad; cuando todos ellos se unen, creamos algo poderoso. Nuestro enfoque integral se basa en cuatro pilares principales, que le explicamos a continuación.",
     "c.intro": "Introducción", "c.tap": "Toque para ampliar", "c.prev": "Anterior", "c.next": "Siguiente",
     "c.close": "Cerrar video", "c.play": "Ver video", "c.soon": "Video próximamente",
