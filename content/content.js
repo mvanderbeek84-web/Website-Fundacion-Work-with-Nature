@@ -64,7 +64,7 @@ window.WWN_CONTENT = {
     "p3.t2": "Kids in the forest", "p3.p2": "Hundreds of school children have planted trees and walked the forest with our team.",
     "p3.t3": "Guided walks", "p3.p3": "Guided walks bring neighbours and visitors into the reserve to see what is being protected.",
     "p3.c1": "School children with tree seedlings", "p3.c2": "The first guided walk to the reserve",
-    "p3.c3": "Children planting trees on a hillside", "p3.c4": "Volunteers after a planting day",
+    "p3.c3": "We plant seedlings together with the kids, right in the reserve", "p3.c4": "Volunteers and students after a planting day",
     "p3.c5": "A group at the field station", "p3.c6": "The team at the station",
 
     "p4.name": "Reforestation",
