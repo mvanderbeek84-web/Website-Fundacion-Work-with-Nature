@@ -73,7 +73,7 @@ window.WWN_CONTENT = {
     "p4.t1": "Native trees", "p4.p1": "We plant native species that belong in this forest and give food and shelter to wildlife. Over 30 different species have been used to regrow over 38 hectares of pasture.",
     "p4.t2": "Connectivity", "p4.p2": "Old cattle pastures are restored into forest. This not only creates valuable habitat for animals and plants, but also connects forests to create corridors that allow movement and migration.",
     "p4.t3": "Enrichment planting", "p4.p3": "We also restore existing forest, for example by planting tree species that were extracted in the past. Slow-growing species that were selectively logged need some help to re-establish a population.",
-    "p4.c1": "Planting a young tree", "p4.c2": "Planting in the forest",
+    "p4.c1": "Planting a young tree", "p4.c2": "Enrichment planting",
     "p4.c3": "Planting Manu Negro", "p4.c4": "Planting a seedling inside the forest",
     "p4.c5": "Pilón seedling", "p4.c6": "More than 40,000 trees planted already", "p4.c7": "Young trees after 1.5 years",
 
@@ -192,7 +192,7 @@ window.WWN_CONTENT = {
     "p4.t1": "Árboles nativos", "p4.p1": "Sembramos especies nativas que pertenecen a este bosque y dan alimento y refugio a la fauna. Hemos utilizado más de 30 especies diferentes para recuperar más de 38 hectáreas de potrero.",
     "p4.t2": "Conectividad", "p4.p2": "Restauramos antiguos potreros para convertirlos en bosque. Esto no solo crea un hábitat valioso para animales y plantas, sino que también conecta bosques y forma corredores que permiten el movimiento y la migración.",
     "p4.t3": "Siembra de enriquecimiento", "p4.p3": "También restauramos el bosque existente, por ejemplo sembrando especies de árboles que fueron extraídas en el pasado. Las especies de crecimiento lento que se talaron de forma selectiva necesitan ayuda para restablecer sus poblaciones.",
-    "p4.c1": "Sembrando un árbol joven", "p4.c2": "Sembrando en el bosque",
+    "p4.c1": "Sembrando un árbol joven", "p4.c2": "Siembra de enriquecimiento",
     "p4.c3": "Sembrando manú negro", "p4.c4": "Sembrando una plántula dentro del bosque",
     "p4.c5": "Plántula de pilón", "p4.c6": "Más de 40.000 árboles sembrados hasta ahora", "p4.c7": "Árboles jóvenes después de año y medio",
 
