@@ -158,7 +158,7 @@
       opener = btn;
       var name = btn.getAttribute('data-film');
       lbTitle.textContent = tr(btn.getAttribute('data-title-key'));
-      lb.classList.add('lb-portrait');
+      if (!btn.classList.contains('cam')) lb.classList.add('lb-portrait');
       lbVideo.poster = 'assets/video/' + name + '-poster.jpg';
       lbVideo.innerHTML = '';
       var src = document.createElement('source'); src.src = 'assets/video/' + name + '-720p.mp4'; src.type = 'video/mp4'; lbVideo.appendChild(src);

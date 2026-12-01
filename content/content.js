@@ -19,7 +19,7 @@ window.WWN_CONTENT = {
   en: {
     "meta.title": "Fundación Work with Nature · Protecting Costa Rica's rainforest",
     "skip": "Skip to content",
-    "nav.pillars": "Our goals", "nav.gallery": "Gallery", "nav.team": "Team", "nav.tours": "Tours", "nav.blog": "Blog",
+    "nav.pillars": "Our goals", "nav.gallery": "Gallery", "nav.team": "Team", "nav.tours": "Tours", "nav.cams": "Videos", "nav.blog": "Blog",
     "nav.library": "Library", "nav.contact": "Contact", "nav.donate": "Donate", "nav.menu": "Menu",
     "nav.lang": "Español",
     "brand.home": "Fundación Work with Nature, back to top",
@@ -112,6 +112,10 @@ window.WWN_CONTENT = {
     "team.n4": "Gerald", "team.r4": "Guide", "team.n5": "Maarten", "team.r5": "Biologist", "team.n6": "Eric", "team.r6": "Guard",
     "team.name": "[Name]", "team.role": "[Role]",
 
+    "cams.eyebrow": "Trail cameras", "cams.title": "Caught on camera", "cams.all": "All videos →",
+    "vid.page": "All videos", "vid.lead": "Trail camera clips and research films, all recorded in our nature reserve. Click a video to watch it.",
+    "cams.lead": "Hidden cameras in the reserve show who walks the trails when nobody is watching. Click a video to watch it.",
+    "cams.c1": "Red brocket deer on the trail", "cams.c2": "Collared peccary foraging", "cams.c3": "Ocelot at night",
     "blog.eyebrow": "From the field", "blog.title": "Latest stories", "blog.all": "All stories →",
     "blog.d1": "[Date]", "blog.t1": "[Story title]", "blog.x1": "[One or two lines about the story.]",
     "blog.d2": "[Date]", "blog.t2": "[Story title]", "blog.x2": "[One or two lines about the story.]",
@@ -140,13 +144,13 @@ window.WWN_CONTENT = {
     "con.noMail": "The contact form is not connected yet. Please reach us through Adopt Rainforest for now.",
 
     "foot.copy": "© {year} Fundación Work with Nature · In partnership with Adopt Rainforest",
-    "foot.social": "[Instagram] · [Facebook] · [YouTube]"
+    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · [Facebook] · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a>"
   },
 
   es: {
     "meta.title": "Fundación Work with Nature · Protegiendo el bosque lluvioso de Costa Rica",
     "skip": "Ir al contenido",
-    "nav.pillars": "Nuestros objetivos", "nav.gallery": "Galería", "nav.team": "Equipo", "nav.tours": "Tours", "nav.blog": "Blog",
+    "nav.pillars": "Nuestros objetivos", "nav.gallery": "Galería", "nav.team": "Equipo", "nav.tours": "Tours", "nav.cams": "Videos", "nav.blog": "Blog",
     "nav.library": "Biblioteca", "nav.contact": "Contacto", "nav.donate": "Donar", "nav.menu": "Menú",
     "nav.lang": "English",
     "brand.home": "Fundación Work with Nature, volver arriba",
@@ -239,6 +243,10 @@ window.WWN_CONTENT = {
     "team.n4": "Gerald", "team.r4": "Guía", "team.n5": "Maarten", "team.r5": "Biólogo", "team.n6": "Eric", "team.r6": "Guarda",
     "team.name": "[Nombre]", "team.role": "[Función]",
 
+    "cams.eyebrow": "Cámaras trampa", "cams.title": "Captados por la cámara", "cams.all": "Todos los videos →",
+    "vid.page": "Todos los videos", "vid.lead": "Videos de cámaras trampa y de investigación, todos grabados en nuestra reserva natural. Haga clic en un video para verlo.",
+    "cams.lead": "Cámaras escondidas en la reserva muestran quién recorre los senderos cuando nadie está mirando. Haga clic en un video para verlo.",
+    "cams.c1": "Cabro de monte en el sendero", "cams.c2": "Saíno buscando comida", "cams.c3": "Manigordo de noche",
     "blog.eyebrow": "Desde el campo", "blog.title": "Últimas historias", "blog.all": "Todas las historias →",
     "blog.d1": "[Fecha]", "blog.t1": "[Título de la historia]", "blog.x1": "[Una o dos líneas sobre la historia.]",
     "blog.d2": "[Fecha]", "blog.t2": "[Título de la historia]", "blog.x2": "[Una o dos líneas sobre la historia.]",
@@ -267,6 +275,6 @@ window.WWN_CONTENT = {
     "con.noMail": "El formulario aún no está conectado. Por ahora, contáctenos por medio de Adopt Rainforest.",
 
     "foot.copy": "© {year} Fundación Work with Nature · En alianza con Adopt Rainforest",
-    "foot.social": "[Instagram] · [Facebook] · [YouTube]"
+    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · [Facebook] · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a>"
   }
 };

@@ -462,3 +462,15 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 /* Nav labels stay on one line */
 .nav a{white-space:nowrap}
 @media (min-width:1081px) and (max-width:1280px){.nav{gap:18px}}
+/* Trail camera videos: landscape cards in a dark night panel */
+.cam-panel{background:#0B110D;margin:40px clamp(8px,2vw,24px) 0;padding:14px;border-radius:clamp(20px,2.4vw,32px)}
+.cam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px}
+.film.cam{aspect-ratio:16/9}
+@media (max-width:700px){.cam-panel{padding:10px}.cam-grid{gap:10px}}
+/* Videos page */
+.vid-group{margin-bottom:64px}
+.vid-h{font:700 24px/32px var(--slab);margin:0 0 4px}
+.vid-group .cam-panel,.vid-group .film-panel{margin:16px 0 0}
+.vid-films{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1100px){.vid-films{display:grid;overflow:visible;grid-template-columns:repeat(3,minmax(0,1fr))}.vid-films .film{flex:none}}
+@media (max-width:700px){.vid-films{grid-template-columns:repeat(2,minmax(0,1fr))}}
