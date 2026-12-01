@@ -420,3 +420,4 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .blk img[src*="research-1"]{object-position:46% 50%}
 .blk img[src*="research-2"]{object-position:58% 50%}
 .blk img[src*="research-0"]{object-position:52% 50%}
+.photo-lb figcaption{display:none}
