@@ -48,7 +48,7 @@ window.WWN_CONTENT = {
     "p1.c5": "Green and black poison dart frog", "p1.c6": "A snake resting on a leaf",
 
     "p2.name": "Research",
-    "p2.intro": "Students and scientists study the reserve with us, so we learn what lives here and how to protect it best.",
+    "p2.intro": "Students, volunteers and scientists study the reserve with us, so we learn what lives here and how to protect it best.",
     "p2.fig1": "species observed", "p2.fig2": "research projects", "p2.video": "Return of the climbers",
     "p2.t1": "Biodiversity research", "p2.p1": "To protect nature, we need to know what it actually is we're protecting. With the help of hundreds of students, we have identified many animal and plant species. And we have learned how to help species in need.",
     "p2.t2": "A living laboratory", "p2.p2": "Birds, moths, frogs, mammals and seedlings: research projects cover every layer of the forest.",
@@ -165,7 +165,7 @@ window.WWN_CONTENT = {
     "p1.c5": "Rana venenosa verde y negra", "p1.c6": "Una serpiente descansando en una hoja",
 
     "p2.name": "Investigación",
-    "p2.intro": "Estudiantes y científicos estudian la reserva con nosotros, para saber qué vive aquí y cómo protegerlo mejor.",
+    "p2.intro": "Estudiantes, voluntarios y científicos estudian la reserva con nosotros, para saber qué vive aquí y cómo protegerlo mejor.",
     "p2.fig1": "especies observadas", "p2.fig2": "proyectos de investigación", "p2.video": "El regreso de los escaladores",
     "p2.t1": "Investigación de la biodiversidad", "p2.p1": "Para proteger la naturaleza, necesitamos saber qué es exactamente lo que estamos protegiendo. Con la ayuda de cientos de estudiantes, hemos identificado muchas especies de animales y plantas. Y hemos aprendido cómo ayudar a las especies que lo necesitan.",
     "p2.t2": "Un laboratorio vivo", "p2.p2": "Aves, polillas, ranas, mamíferos y plántulas: la investigación abarca todas las capas del bosque.",
