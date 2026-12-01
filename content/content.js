@@ -6,7 +6,7 @@ window.WWN_CONTENT = {
   settings: {
     contactEmail: "",            // TODO: foundation email address, used by the contact form
     whatsapp: "",                // TODO: e.g. "+506 0000 0000"
-    toursUrl: "#",               // TODO: link to the Barbilla tour website
+    toursUrl: "https://website-ecotourism-wwn.mvanderbeek84.workers.dev/",
     adoptUrl: "https://www.adoptrainforest.com",
     adoptUrlEs: "https://www.adoptrainforest.com",
     pricePerM2: 2.5,
