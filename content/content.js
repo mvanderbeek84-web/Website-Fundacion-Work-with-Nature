@@ -55,7 +55,7 @@ window.WWN_CONTENT = {
     "p2.t3": "Students in the field", "p2.p3": "We receive students year-round to work on their thesis or practical training, anywhere from secondary vocational education, to applied sciences and academic education or as a volunteer. Anyone can help us understand the rainforest better.",
     "p2.c1": "Climbing a tree to check a nest box", "p2.c2": "The research station from above",
     "p2.c3": "An artificial breeding pond for tree frogs", "p2.c4": "A lizard on a branch at night",
-    "p2.c5": "Reticulated glass frogs", "p2.c6": "Glass frog close-up",
+    "p2.c5": "Looking out over the forest", "p2.c6": "Glass frog close-up",
 
     "p3.name": "Social impact",
     "p3.intro": "The forest is protected best by the people who live beside it. We work with and for the local communities.",
@@ -172,7 +172,7 @@ window.WWN_CONTENT = {
     "p2.t3": "Estudiantes en el campo", "p2.p3": "Recibimos estudiantes durante todo el año para realizar su tesis o práctica profesional, desde la educación técnica secundaria hasta la educación superior técnica y universitaria, o como voluntarios. ¡Cualquier persona puede ayudarnos a comprender mejor el bosque lluvioso!",
     "p2.c1": "Subiendo a un árbol para revisar una caja nido", "p2.c2": "La estación de investigación desde el aire",
     "p2.c3": "Un estanque artificial de reproducción para ranas arborícolas", "p2.c4": "Una lagartija en una rama de noche",
-    "p2.c5": "Ranas de vidrio reticuladas", "p2.c6": "Rana de vidrio de cerca",
+    "p2.c5": "Contemplando el bosque", "p2.c6": "Rana de vidrio de cerca",
 
     "p3.name": "Impacto social",
     "p3.intro": "Quienes mejor protegen el bosque son las personas que viven a su lado. Trabajamos con y para las comunidades locales.",
