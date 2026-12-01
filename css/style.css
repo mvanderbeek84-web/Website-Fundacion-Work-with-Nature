@@ -405,3 +405,10 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .cap::before{content:"";display:block;width:24px;height:2px;background:#CAE260;margin-bottom:10px}
 .vcap small{font:500 10px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
 .blk img[src*="glass-frog-diane"]{object-position:64% 50%}
+/* Hero movement v2: stronger drift, scroll parallax, slow light sweep */
+@keyframes kenburns2{0%{transform:scale(1.04) translate(0,0)}50%{transform:scale(1.13) translate(-2%,-1.5%)}100%{transform:scale(1.18) translate(1.5%,-2.5%)}}
+.hero-photo{transform:translate3d(0,var(--hero-par,0px),0);will-change:transform}
+.hero-photo img{animation:kenburns2 20s ease-in-out infinite alternate}
+.hero-photo::after{content:"";position:absolute;inset:-20%;pointer-events:none;background:linear-gradient(110deg,rgba(255,250,220,0) 35%,rgba(255,250,220,.28) 48%,rgba(255,250,220,0) 60%);mix-blend-mode:soft-light;animation:herolight 14s ease-in-out infinite}
+@keyframes herolight{0%{transform:translateX(-45%)}60%,100%{transform:translateX(45%)}}
+@media (prefers-reduced-motion:reduce){.hero-photo img{animation:none}.hero-photo::after{display:none}.hero-photo{transform:none}}

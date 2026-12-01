@@ -242,3 +242,12 @@
 
   applyLang();
 })();
+
+/* Hero parallax: the photo scrolls a little slower than the page */
+(function () {
+  var ph = document.querySelector('.hero-photo');
+  if (!ph || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function upd() { ticking = false; var y = window.scrollY; if (y < window.innerHeight * 1.2) ph.style.setProperty('--hero-par', (y * 0.3).toFixed(1) + 'px'); }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+})();
