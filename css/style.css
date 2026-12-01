@@ -421,3 +421,9 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .blk img[src*="research-2"]{object-position:58% 50%}
 .blk img[src*="research-0"]{object-position:52% 50%}
 .photo-lb figcaption{display:none}
+/* Gallery panel: same rim as the pillars, in warm cacao */
+.gal-panel{background:#3A2419;margin:40px clamp(8px,2vw,24px) 0;padding:14px 0;border-radius:clamp(20px,2.4vw,32px);overflow:hidden}
+.gal-panel .gal-rows{margin-top:0;gap:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.gal-panel .gal-track{gap:14px}
+.gal-panel .gal-item{background:#4A2F22}
+@media (max-width:700px){.gal-panel{padding:10px 0}.gal-panel .gal-rows,.gal-panel .gal-track{gap:10px}}
