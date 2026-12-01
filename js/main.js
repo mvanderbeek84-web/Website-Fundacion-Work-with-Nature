@@ -33,6 +33,7 @@
     $$('[data-i18n-html]').forEach(function (el) { el.innerHTML = tr(el.getAttribute('data-i18n-html')); });
     $$('[data-i18n-alt]').forEach(function (el) { el.alt = tr(el.getAttribute('data-i18n-alt')); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', tr(el.getAttribute('data-i18n-aria'))); });
+    $$('[data-i18n-title]').forEach(function (el) { el.title = tr(el.getAttribute('data-i18n-title')); });
     $$('[data-lang-toggle] [data-l]').forEach(function (s) { s.setAttribute('aria-current', s.getAttribute('data-l') === lang ? 'true' : 'false'); });
     $$('[data-adopt]').forEach(function (a) { a.href = (lang === 'es' && S.adoptUrlEs) || S.adoptUrl || a.href; });
     $$('[data-tours]').forEach(function (a) { if (S.toursUrl) a.href = S.toursUrl; });
