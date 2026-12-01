@@ -150,7 +150,26 @@
       $('[data-close]', lb).focus();
     });
   });
+  /* Research films: always playable, portrait */
+  $$('[data-film]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!lb) return;
+      opener = btn;
+      var name = btn.getAttribute('data-film');
+      lbTitle.textContent = tr(btn.getAttribute('data-title-key'));
+      lb.classList.add('lb-portrait');
+      lbVideo.poster = 'assets/video/' + name + '-poster.jpg';
+      lbVideo.innerHTML = '';
+      var src = document.createElement('source'); src.src = 'assets/video/' + name + '-720p.mp4'; src.type = 'video/mp4'; lbVideo.appendChild(src);
+      lbVideo.load();
+      if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+      document.body.style.overflow = 'hidden';
+      var p = lbVideo.play(); if (p && p.catch) p.catch(function () {});
+      $('[data-close]', lb).focus();
+    });
+  });
   if (lb) {
+    lb.addEventListener('close', function () { lb.classList.remove('lb-portrait'); });
     $('[data-close]', lb).addEventListener('click', closeLb);
     lb.addEventListener('cancel', function (e) { e.preventDefault(); closeLb(); });
     lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });

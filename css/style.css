@@ -430,3 +430,21 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 /* Team: placeholder cards for people still to be added */
 .person-tbd .ph{aspect-ratio:4/5;border-radius:var(--r-lg);background:var(--night-800);border:2px dashed var(--night-600);display:flex;align-items:center;justify-content:center;color:var(--night-600)}
 .person-tbd h3,.person-tbd p{color:var(--lichen)}
+/* Research films: portrait video cards in a dark panel */
+.films{padding-top:96px}
+.film-panel{background:var(--canopy-900);margin:40px clamp(8px,2vw,24px) 0;padding:14px;border-radius:clamp(20px,2.4vw,32px)}
+.film-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.film{position:relative;display:block;padding:0;border:0;cursor:pointer;aspect-ratio:9/16;border-radius:var(--r-lg);overflow:hidden;background:#0B110D;text-align:left;color:#F6F1E6}
+.film img{width:100%;height:100%;object-fit:cover;transition:transform var(--t-slow) var(--ease),filter var(--t-med);filter:brightness(.9)}
+.film:hover img,.film:focus-visible img{transform:scale(1.05);filter:none}
+.film .play{width:56px;height:56px;margin:-28px 0 0 -28px}
+.film .play svg{width:22px;height:22px}
+.film:hover .play,.film:focus-visible .play{transform:scale(1.08)}
+.fcap{position:absolute;left:0;right:0;bottom:0;padding:48px 16px 16px;background:linear-gradient(transparent,rgba(11,17,13,.92))}
+.fcap::before{content:"";display:block;width:24px;height:2px;background:#CAE260;margin-bottom:10px}
+.fcap .ft{display:block;font:700 16px/21px var(--slab)}
+.fcap .fb{display:block;margin-top:6px;font:500 10px/15px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#A9B7A9}
+.lightbox.lb-portrait .lb-in{width:min(460px,100%)}
+.lightbox.lb-portrait .lb-video{aspect-ratio:9/16;max-height:80vh;width:auto;margin:0 auto}
+@media (max-width:1100px){.film-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.film-track::-webkit-scrollbar{display:none}.film{flex:0 0 clamp(170px,42vw,240px);scroll-snap-align:start}}
+@media (max-width:700px){.film-panel{padding:10px}.film-track{gap:10px}}
