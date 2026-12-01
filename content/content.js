@@ -144,7 +144,7 @@ window.WWN_CONTENT = {
     "con.noMail": "The contact form is not connected yet. Please reach us through Adopt Rainforest for now.",
 
     "foot.copy": "© {year} Fundación Work with Nature · In partnership with Adopt Rainforest",
-    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · [Facebook] · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.tiktok.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">TikTok</a>"
+    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://www.facebook.com/adopteerregenwoud\" target=\"_blank\" rel=\"noopener\">Facebook</a> · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.tiktok.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">TikTok</a>"
   },
 
   es: {
@@ -275,6 +275,6 @@ window.WWN_CONTENT = {
     "con.noMail": "El formulario aún no está conectado. Por ahora, contáctenos por medio de Adopt Rainforest.",
 
     "foot.copy": "© {year} Fundación Work with Nature · En alianza con Adopt Rainforest",
-    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · [Facebook] · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.tiktok.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">TikTok</a>"
+    "foot.social": "<a href=\"https://www.instagram.com/adoptrainforest/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://www.facebook.com/adopteerregenwoud\" target=\"_blank\" rel=\"noopener\">Facebook</a> · <a href=\"https://www.youtube.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.tiktok.com/@adoptrainforest\" target=\"_blank\" rel=\"noopener\">TikTok</a>"
   }
 };
