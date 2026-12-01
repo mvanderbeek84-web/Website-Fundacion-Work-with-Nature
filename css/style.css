@@ -412,3 +412,7 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .hero-photo::after{content:"";position:absolute;inset:-20%;pointer-events:none;background:linear-gradient(110deg,rgba(255,250,220,0) 35%,rgba(255,250,220,.28) 48%,rgba(255,250,220,0) 60%);mix-blend-mode:soft-light;animation:herolight 14s ease-in-out infinite}
 @keyframes herolight{0%{transform:translateX(-45%)}60%,100%{transform:translateX(45%)}}
 @media (prefers-reduced-motion:reduce){.hero-photo img{animation:none}.hero-photo::after{display:none}.hero-photo{transform:none}}
+/* Video titles match the photo captions (field label) */
+.vcap{padding:48px 20px 18px;font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#F6F1E6}
+.vcap::before{content:"";display:block;width:24px;height:2px;background:#CAE260;margin-bottom:10px}
+.vcap small{font:500 10px/16px var(--mono);letter-spacing:.14em;color:#A9B7A9;margin-top:2px}
