@@ -64,7 +64,7 @@ window.WWN_CONTENT = {
     "p3.t2": "Kids in the forest", "p3.p2": "Hundreds of school children have planted trees and walked the forest with our team.",
     "p3.t3": "Guided walks", "p3.p3": "Guided walks bring neighbours and visitors into the reserve to see what is being protected.",
     "p3.c1": "School children with tree seedlings", "p3.c2": "The first guided walk to the reserve",
-    "p3.c3": "We plant seedlings together with the kids, right in the reserve", "p3.c4": "Volunteers and students after a planting day",
+    "p3.c3": "We explore natural treasures with the kids", "p3.c4": "Volunteers and students after a planting day",
     "p3.c5": "A group at the field station", "p3.c6": "National Herpetofauna Count with our neighbors",
 
     "p4.name": "Reforestation",
@@ -181,7 +181,7 @@ window.WWN_CONTENT = {
     "p3.t2": "Niños en el bosque", "p3.p2": "Cientos de escolares han sembrado árboles y caminado por el bosque con nuestro equipo.",
     "p3.t3": "Caminatas guiadas", "p3.p3": "Las caminatas guiadas llevan a vecinos y visitantes a la reserva para conocer lo que se protege.",
     "p3.c1": "Escolares con plántulas de árboles", "p3.c2": "La primera caminata guiada a la reserva",
-    "p3.c3": "Sembramos plántulas junto con los niños, dentro de la reserva", "p3.c4": "Voluntarios y estudiantes después de un día de siembra",
+    "p3.c3": "Exploramos tesoros naturales con los niños", "p3.c4": "Voluntarios y estudiantes después de un día de siembra",
     "p3.c5": "Un grupo en la estación de campo", "p3.c6": "Conteo Nacional de Herpetofauna con nuestros vecinos",
 
     "p4.name": "Reforestación",
