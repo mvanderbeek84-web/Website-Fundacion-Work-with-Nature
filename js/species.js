@@ -23,16 +23,12 @@
   var PH = PLANTS ? {
     'Cedrela odorata': ['cedrela-odorata.jpg', 'Neptalí Ramírez Marcial', 'CC BY 4.0', 6002069],
     'Caryocar costaricense': ['caryocar-costaricense.jpg', 'Chris D Thomas', 'CC BY 4.0', 260202677],
-    'Coffea arabica': ['coffea-arabica.jpg', 'Damien Wallace', 'CC0', 267257197],
     'Dalbergia retusa': ['dalbergia-retusa.jpg', 'Yu', 'CC BY-SA 4.0', 343908080],
-    'Eucalyptus deglupta': ['eucalyptus-deglupta.jpg', 'steve b', 'CC0', 145410521],
-    'Euphorbia geroldii': ['euphorbia-geroldii.jpg', 'Louis Aureglia', 'CC BY 4.0', 215574932],
     'Parmentiera valerii': ['parmentiera-valerii.jpg', 'Dan MacNeal', 'CC BY 4.0', 201568492],
     'Phragmipedium humboldtii': ['phragmipedium-humboldtii.jpg', 'Kai Squires', 'CC BY 4.0', 117615340],
     'Swietenia humilis': ['swietenia-humilis.jpg', 'Neptalí Ramírez Marcial', 'CC BY 4.0', 4984178],
     'Swietenia macrophylla': ['swietenia-macrophylla.jpg', 'Alaina Krakowiak', 'CC BY 4.0', 147848865],
     'Tachigali versicolor': ['tachigali-versicolor.jpg', 'Geoff Shuetrim', 'CC BY 4.0', 19498306],
-    'Tectona grandis': ['tectona-grandis.jpg', 'Meng-Ying Tsai', 'CC0', 190538882],
     'Vanilla planifolia': ['vanilla-planifolia.jpg', 'Aldous13', 'CC BY 4.0', 213494308],
     'Cassipourea elliptica': ['cassipourea-elliptica.jpg', 'ritirene', 'CC BY 4.0', 98869511]
   } : {
@@ -46,7 +42,7 @@
     'Kinosternon angustipons': ['kinosternon.jpg', 'Lasse W.', 'CC BY 4.0', 303110146]
   };
   var IMG = PLANTS ? 'assets/img/plants/' : 'assets/img/species/';
-  /* Globally threatened, but planted here and not native to Costa Rica */
+  /* Globally threatened, but planted here and not native to Costa Rica: kept in the full list, left out of the threatened overview and its count */
   var PLANTED = PLANTS ? { 'Coffea arabica': 1, 'Eucalyptus deglupta': 1, 'Euphorbia geroldii': 1, 'Tectona grandis': 1 } : {};
 
   var st = { g: 'all', q: '', sort: 'g', dir: 1 };
@@ -66,7 +62,7 @@
   function sciCell(s) { return '<i>' + esc(s.sci) + '</i>' + (s.old ? '<span class="sp-was">' + esc(t('sp.was')) + ' <i>' + esc(s.old) + '</i></span>' : ''); }
 
   function render() {
-    var thr = SP.filter(isT), nt = SP.filter(function (s) { return s.s === 'NT'; }).length;
+    var thr = SP.filter(function (s) { return isT(s) && !PLANTED[s.sci]; }), nt = SP.filter(function (s) { return s.s === 'NT'; }).length;
     var max = Math.max.apply(null, GROUPS.map(function (g) { return byG[g].length; }));
     var bars = GROUPS.map(function (g) {
       var n = byG[g].length, c = counts(byG[g]);
