@@ -866,3 +866,12 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 .swipe-hint.gone{opacity:0;transform:scale(.6)}
 @keyframes hintPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
 @media (prefers-reduced-motion:reduce){.swipe-hint.pulse{animation:none}}
+/* Team: compact cards, more per row */
+.team-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:20px 16px}
+.person img,.person-tbd .ph{aspect-ratio:1;border-radius:var(--r-md)}
+.person-tbd .ph svg{width:36px;height:36px}
+.person h3{margin:10px 0 0;font-size:15px;line-height:20px}
+.person p{font-size:12px;line-height:17px}
+@media (max-width:1100px){.team-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:800px){.team-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:520px){.team-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}.person h3{font-size:14px}}
