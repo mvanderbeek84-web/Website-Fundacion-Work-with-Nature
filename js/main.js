@@ -237,7 +237,7 @@
     if (!lb) return;
     lbVideo.pause();
     lbClose(lb, lbVideo, opener && ($('img', opener) || opener), function () {
-      lbVideo.innerHTML = ''; lbVideo.removeAttribute('src'); lbVideo.load();
+      lbVideo.innerHTML = ''; lbVideo.removeAttribute('src'); lbVideo.load(); dropBlob();
       lb.classList.remove('lb-portrait');
       if (opener) opener.focus();
     });
@@ -250,6 +250,31 @@
       btn.removeAttribute('data-video');
     });
   }
+  /* Seeking: some hosts don't answer partial (range) requests, so the browser can't jump ahead.
+     If the video turns out not to be seekable, load it whole in the background and swap it in. */
+  var blobUrl = null, seekTok = 0;
+  function dropBlob() { seekTok++; if (blobUrl) { URL.revokeObjectURL(blobUrl); blobUrl = null; } }
+  function seekFix(url) {
+    dropBlob();
+    var tok = seekTok;
+    lbVideo.addEventListener('loadedmetadata', function check() {
+      lbVideo.removeEventListener('loadedmetadata', check);
+      if (tok !== seekTok || !window.fetch || !window.URL) return;
+      var d = lbVideo.duration, sk = lbVideo.seekable;
+      if (sk.length && sk.end(sk.length - 1) >= d - 0.5) return; // seeking works already
+      fetch(url, { cache: 'no-store' }).then(function (r) { return r.ok ? r.blob() : null; }).then(function (b) {
+        if (!b || tok !== seekTok) return;
+        var t = lbVideo.currentTime, paused = lbVideo.paused;
+        blobUrl = URL.createObjectURL(b);
+        lbVideo.innerHTML = ''; lbVideo.src = blobUrl;
+        lbVideo.addEventListener('loadedmetadata', function back() {
+          lbVideo.removeEventListener('loadedmetadata', back);
+          try { lbVideo.currentTime = t; } catch (e) {}
+          if (!paused) { var q = lbVideo.play(); if (q && q.catch) q.catch(function () {}); }
+        });
+      }).catch(function () {});
+    });
+  }
   function playIn(btn, name, sources, portrait) {
     if (!lb) return;
     opener = btn;
@@ -259,6 +284,7 @@
     lbVideo.innerHTML = '';
     sources.forEach(function (u) { var src = document.createElement('source'); src.src = u; src.type = 'video/mp4'; lbVideo.appendChild(src); });
     lbVideo.load();
+    seekFix(sources[0]);
     lbOpen(lb, lbVideo, $('img', btn) || btn);
     var p = lbVideo.play(); if (p && p.catch) p.catch(function () {});
     $('[data-close]', lb).focus();
