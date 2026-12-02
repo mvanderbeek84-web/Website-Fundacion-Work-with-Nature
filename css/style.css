@@ -883,10 +883,9 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 /* Gallery panel back to dark forest green (like the goal panels) */
 .gal-panel{background:#0F2A16}
 .gal-panel .gal-item{background:#18361F}
-/* Section backgrounds from the design system only: paper #F6F1E6, soft fill #ECE5D5, canopy-100 #DDF3E1 */
-#pillars,#films,#library,#instagram{background:#F6F1E6}
-#gallery,#tours,#partners{background:#ECE5D5}
-#team,#trailcams,#contact{background:#DDF3E1}
+/* Section backgrounds: only paper (white) #F6F1E6, beige #ECE5D5 and the dark green islands (user: no light green) */
+#pillars,#team,#tours,#library,#instagram{background:#F6F1E6}
+#gallery,#films,#trailcams,#partners,#contact{background:#ECE5D5}
 /* Species list: plant groups, planted tag, back-to-top button */
 .sp-page{--sp-tre:#2E7A3D;--sp-pal:#7E9A2E;--sp-shr:#2A8C7C;--sp-her:#C4572B;--sp-vin:#8C5A3C;--sp-epi:#A04D86;--sp-gra:#9A7B1F;--sp-fer:#2D6A9A}
 .sp-planted{font-size:12px;color:var(--cacao);background:var(--night-800);border-radius:999px;padding:2px 8px;align-self:flex-start}
@@ -913,3 +912,28 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 .spot-thumb:hover,.spot-thumb:focus-visible{opacity:.9}
 .spot-thumb.on{opacity:1;outline:2px solid #CAE260;outline-offset:2px}
 @media (max-width:700px){.spot-stage{aspect-ratio:4/3}.spot-thumb{width:72px;height:50px;border-radius:8px}.spot-nav{width:38px;height:38px;margin-top:-19px}.spot-cap span{display:none}}
+/* Partners: four main partners large, the others smaller and more per row */
+.partner-main{grid-template-columns:repeat(4,minmax(0,1fr));max-width:calc((100% - 70px) / 6 * 4 + 42px)}
+.partner-more{margin-top:14px;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.partner-more .partner{min-height:118px;padding:12px;gap:10px}
+.partner-more .p-mark{min-height:52px}
+.partner-more .p-mark img{max-height:52px}
+.partner-more .p-name{font-size:14px;line-height:19px}
+.partner-more .p-label{min-height:32px;padding-top:8px;font-size:9px;line-height:13px;letter-spacing:.1em}
+@media (max-width:1100px){.partner-main{max-width:none}.partner-more{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:700px){.partner-main{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-more{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.partner-more .partner{min-height:104px;padding:10px 8px}.partner-more .p-mark{min-height:44px}.partner-more .p-mark img{max-height:40px}.partner-more .p-name{font-size:13px;line-height:17px}}
+/* Contact map: direct link to Google Maps (phones open it instead of the embed) */
+.map-open{display:inline-flex;align-items:center;gap:4px;min-height:44px;margin-top:8px;font-weight:500;color:var(--canopy-300)}
+.map-open:hover{color:var(--canopy-100)}
+@media (max-width:700px){.contact-card .map{aspect-ratio:16/10}}
+/* YouTube player in the video lightbox + goal films on the videos page */
+.lb-yt{width:100%;aspect-ratio:16/9;max-height:80vh;border-radius:20px;overflow:hidden;background:#0B110D}
+.lb-yt[hidden],.lb-video[hidden]{display:none}
+.lb-yt iframe{display:block;width:100%;height:100%;border:0}
+.lightbox.lb-portrait .lb-yt{aspect-ratio:9/16;width:auto;height:min(80vh,820px);margin:0 auto}
+.goal-vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.goal-vids .blk.vid{position:relative;aspect-ratio:16/9;height:auto;min-height:0;width:auto;max-width:none;flex:none}
+.goal-vids .vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yt-ph{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#1C4A27,#0F2A16 70%)}
+@media (max-width:900px){.goal-vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.goal-vids{grid-template-columns:1fr}}

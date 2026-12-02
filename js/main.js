@@ -17,6 +17,9 @@
   /* ---------- Map: Google Maps only loads after a click ---------- */
   $$('[data-map-load]').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      /* Phones: the embedded map is cramped and fights with page scrolling, so open Google Maps (app) instead */
+      var open = $('[data-map-open]', btn.closest('.contact-card') || document);
+      if (open && window.matchMedia('(max-width: 700px), (hover: none) and (pointer: coarse)').matches) { window.open(open.href, '_blank', 'noopener'); return; }
       var box = btn.parentNode, f = document.createElement('iframe');
       f.src = box.getAttribute('data-map-src');
       f.title = tr('con.map'); f.setAttribute('data-i18n-title', 'con.map');
@@ -232,18 +235,43 @@
   }
 
   /* ---------- Video lightbox ---------- */
-  var lb = $('#lightbox'), lbVideo = $('#lbVideo'), lbTitle = $('#lbTitle'), opener = null;
+  var lb = $('#lightbox'), lbVideo = $('#lbVideo'), lbYt = $('#lbYt'), lbTitle = $('#lbTitle'), opener = null;
   function closeLb() {
     if (!lb) return;
     lbVideo.pause();
-    lbClose(lb, lbVideo, opener && ($('img', opener) || opener), function () {
+    var yt = lbYt && !lbYt.hidden;
+    lbClose(lb, yt ? lbYt : lbVideo, opener && ($('img', opener) || opener), function () {
       lbVideo.innerHTML = ''; lbVideo.removeAttribute('src'); lbVideo.load(); dropBlob();
+      if (lbYt) { lbYt.innerHTML = ''; lbYt.hidden = true; lbVideo.hidden = false; }
       lb.classList.remove('lb-portrait');
       if (opener) opener.focus();
     });
   }
+  /* Videos hosted on YouTube: privacy-enhanced player, only loaded after a click */
+  function playYt(btn, id, portrait) {
+    if (!lb || !lbYt) return;
+    opener = btn;
+    lbTitle.textContent = tr(btn.getAttribute('data-title-key'));
+    lb.classList.toggle('lb-portrait', !!portrait);
+    lbVideo.hidden = true; lbYt.hidden = false;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&hl=' + (document.documentElement.lang || 'en');
+    f.title = lbTitle.textContent;
+    f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+    f.setAttribute('allowfullscreen', '');
+    f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    lbYt.innerHTML = ''; lbYt.appendChild(f);
+    lbOpen(lb, lbYt, $('img', btn) || btn);
+    $('[data-close]', lb).focus();
+  }
+  $$('[data-yt]').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopImmediatePropagation();
+      playYt(btn, btn.getAttribute('data-yt'), btn.hasAttribute('data-portrait'));
+    });
+  });
   if (S.showVideos === false) {
-    $$('[data-video]').forEach(function (btn) {
+    $$('[data-video]:not([data-yt])').forEach(function (btn) {
       btn.classList.add('vid-off'); btn.disabled = true; btn.removeAttribute('aria-haspopup');
       var sm = $('.vcap small', btn); if (sm) sm.setAttribute('data-i18n', 'c.soon');
       var sr = $('.sr-only', btn); if (sr) sr.remove();
@@ -289,7 +317,7 @@
     var p = lbVideo.play(); if (p && p.catch) p.catch(function () {});
     $('[data-close]', lb).focus();
   }
-  $$('[data-video]').forEach(function (btn) {
+  $$('[data-video]:not([data-yt])').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var name = btn.getAttribute('data-video');
       playIn(btn, name, (S.videoFolders || ['assets/video/']).map(function (dir) { return dir + name + '-720p.mp4'; }), false);
