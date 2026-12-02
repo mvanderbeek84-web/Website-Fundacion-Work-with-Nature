@@ -850,3 +850,12 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
   .sp-tbl tr.sp-t{background:#FBF1E4}.sp-tbl tr.sp-t td{background:none}
   .sp-tbl td.sp-empty{display:block;text-align:left}.sp-tbl td.sp-empty::before{content:none}
 }
+/* Hero: bigger name, smaller text around it */
+.hero .name{font-size:clamp(40px,10vw,136px)}
+.hero .fund{font-size:clamp(28px,3.4vw,48px)}
+.hero .eyebrow{font-size:11px;letter-spacing:.18em}
+.hero .lead{font-size:17px;line-height:27px;max-width:500px;margin-top:22px}
+.hero .stats{margin-top:56px;padding-top:22px}
+.hero .stats dd{font-size:30px}
+.hero .stats dt{font-size:13px}
+@media (max-width:800px){.hero .stats dd{font-size:24px}.hero .lead{font-size:16px;line-height:25px}}
