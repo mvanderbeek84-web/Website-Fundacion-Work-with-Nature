@@ -429,7 +429,7 @@ a{color:var(--canopy-300)}a:hover{color:var(--canopy-100)}
 .blk img[src*="research-2"]{object-position:58% 50%}
 .blk img[src*="research-0"]{object-position:52% 50%}
 .photo-lb figcaption{display:none}
-/* Gallery panel: same rim as the pillars, in warm cacao */
+/* Gallery panel: same rim as the pillars */
 .gal-panel{background:#3A2419;margin:40px clamp(8px,2vw,24px) 0;padding:14px 0;border-radius:clamp(20px,2.4vw,32px);overflow:hidden}
 .gal-panel .gal-rows{margin-top:0;gap:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
 .gal-panel .gal-track{gap:14px}
@@ -875,3 +875,6 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 @media (max-width:1100px){.team-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (max-width:800px){.team-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:520px){.team-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}.person h3{font-size:14px}}
+/* Gallery panel back to dark forest green (like the goal panels) */
+.gal-panel{background:#0F2A16}
+.gal-panel .gal-item{background:#18361F}
