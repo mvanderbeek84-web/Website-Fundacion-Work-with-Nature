@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://www.work-with-nature.com/sitemap.xml
