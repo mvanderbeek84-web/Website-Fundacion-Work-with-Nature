@@ -163,6 +163,7 @@ window.WWN_CONTENT = {
     "map.f2k": "Neighbour", "map.f2v": "Barbilla National Park", "map.f2p": "The reserve borders the national park on its western side, so the forest continues far into the Talamanca mountains.",
     "map.f3k": "Landscape", "map.f3v": "Caribbean foothills", "map.f3p": "Rivers, old-growth forest and former pastures where we plant new forest, between the lowlands and the mountains.",
     "map.credit": "Boundaries: Fundación Work with Nature. Satellite images: Esri, Maxar, Earthstar Geographics. Elevation: Mapzen terrain tiles on AWS. Map software: MapLibre.",
+    "lib.langEN": "English", "lib.langNL": "Dutch", "lib.pg": "pages",
     "lib.rlead": "Research done in the reserve by students and researchers, grouped by level of education.", "lib.c1": "Secondary vocational education", "lib.c1p": "Practical training and projects by secondary vocational students.", "lib.c2": "Applied sciences", "lib.c2p": "Theses and internship reports from universities of applied sciences.", "lib.c3": "Academic research", "lib.c3p": "Theses and papers by university students and researchers.", "lib.soon": "Papers coming soon",
     "lib.page": "Reports, research and field guides",
 
@@ -362,6 +363,7 @@ window.WWN_CONTENT = {
     "map.f2k": "Vecino", "map.f2v": "Parque Nacional Barbilla", "map.f2p": "La reserva colinda con el parque nacional por el oeste, así que el bosque continúa hasta muy adentro de la cordillera de Talamanca.",
     "map.f3k": "Paisaje", "map.f3v": "Estribaciones del Caribe", "map.f3p": "Ríos, bosque primario y antiguos potreros donde sembramos bosque nuevo, entre las tierras bajas y las montañas.",
     "map.credit": "Límites: Fundación Work with Nature. Imágenes satelitales: Esri, Maxar, Earthstar Geographics. Elevación: Mapzen terrain tiles en AWS. Software del mapa: MapLibre.",
+    "lib.langEN": "Inglés", "lib.langNL": "Neerlandés", "lib.pg": "páginas",
     "lib.rlead": "Investigaciones realizadas en la reserva por estudiantes e investigadores, agrupadas por nivel educativo.", "lib.c1": "Educación técnica secundaria", "lib.c1p": "Prácticas y proyectos de estudiantes de educación técnica secundaria.", "lib.c2": "Ciencias aplicadas", "lib.c2p": "Tesis e informes de pasantía de universidades de ciencias aplicadas.", "lib.c3": "Investigación académica", "lib.c3p": "Tesis y artículos de estudiantes universitarios e investigadores.", "lib.soon": "Próximamente",
     "lib.page": "Informes, investigación y guías de campo",
 

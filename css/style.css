@@ -937,3 +937,11 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 .yt-ph{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#1C4A27,#0F2A16 70%)}
 @media (max-width:900px){.goal-vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.goal-vids{grid-template-columns:1fr}}
+/* Research reports: one card per level, list of PDFs */
+.res-grid:has(.res-docs){grid-template-columns:1fr}
+.res-docs{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.res-doc{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 16px;border-radius:var(--r-md);background:#F6F1E6;border:1px solid #E4DCCB;color:#15281B;text-decoration:none;transition:border-color var(--t-med),transform var(--t-med) var(--ease)}
+.res-doc:hover,.res-doc:focus-visible{border-color:#2E7A3D;transform:translateY(-2px)}
+.res-doc .rd-t{font:600 15px/22px var(--sans)}
+.res-doc .rd-m{font:500 11px/16px var(--mono);letter-spacing:.06em;color:#4E5F51}
+@media (max-width:900px){.res-docs{grid-template-columns:1fr}}
