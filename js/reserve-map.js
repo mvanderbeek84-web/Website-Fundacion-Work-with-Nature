@@ -203,5 +203,5 @@
   map.once('load', begin);
   /* If some tiles are slow or fail, start anyway once the map has drawn */
   map.once('idle', begin);
-  setTimeout(function () { if (map.isStyleLoaded()) begin(); }, 6000);
+  setTimeout(begin, 6000);
 })();
