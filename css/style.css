@@ -859,3 +859,10 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 .hero .stats dd{font-size:30px}
 .hero .stats dt{font-size:13px}
 @media (max-width:800px){.hero .stats dd{font-size:24px}.hero .lead{font-size:16px;line-height:25px}}
+/* Phones: swipe hint as a small circle with an arrow; it pulses once when the row comes into view */
+.swipe-hint{top:50%;right:10px;width:34px;height:34px;padding:0;gap:0;justify-content:center;border-radius:50%;margin-top:-17px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.swipe-hint svg{animation:none}
+.swipe-hint.pulse{animation:hintPulse 1.1s ease-in-out .3s 2}
+.swipe-hint.gone{opacity:0;transform:scale(.6)}
+@keyframes hintPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.swipe-hint.pulse{animation:none}}

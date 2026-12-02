@@ -160,7 +160,7 @@
     if (window.matchMedia('(max-width: 800px)').matches && 'IntersectionObserver' in window) {
       var hint = document.createElement('span');
       hint.className = 'swipe-hint'; hint.setAttribute('aria-hidden', 'true');
-      hint.innerHTML = '<span data-i18n="c.swipe">' + tr('c.swipe') + '</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+      hint.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
       row.appendChild(hint);
       var hideHint = function () { if (track.scrollLeft > 30) { hint.classList.add('gone'); track.removeEventListener('scroll', hideHint); } };
       track.addEventListener('scroll', hideHint, { passive: true });
@@ -169,6 +169,7 @@
         es.forEach(function (e) {
           if (!e.isIntersecting || nudged) return;
           nudged = true; ob.disconnect();
+          hint.classList.add('pulse');
           if (reduce || track.scrollLeft > 4) return;
           setTimeout(function () {
             track.removeEventListener('scroll', hideHint);
