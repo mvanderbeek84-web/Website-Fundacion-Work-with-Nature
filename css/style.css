@@ -760,3 +760,31 @@ a.cd-v:hover,a.cd-v:focus-visible{text-decoration:underline}
   .map-btn[data-view="world"]{display:none}
 }
 @media (prefers-reduced-motion:reduce){.mk-dot::after,.map-spin{animation:none}}
+/* Donate: your impact */
+.donate-box .impact{padding:14px 16px;border-radius:var(--r-md);background:#EEF5E8;border-left:3px solid #2E7A3D}
+.donate-box .impact p{margin:0}
+.donate-box .imp-t{font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#2A6F38}
+.donate-box .imp-p{margin-top:4px!important;font-size:15px;line-height:22px;color:#15281B}
+/* Instagram news */
+#instagram{background:#F6F1E6}
+.ig-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:36px}
+.ig-grid[hidden]{display:none}
+.ig-post{position:relative;display:block;aspect-ratio:1;border-radius:var(--r-md);overflow:hidden;background:#E4ECE6;color:#F6F1E6;text-decoration:none}
+.ig-post img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.ig-post:hover img,.ig-post:focus-visible img{transform:scale(1.05)}
+.ig-cap{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;font-size:13px;line-height:18px;background:linear-gradient(0deg,rgba(11,26,16,.92),rgba(11,26,16,0));opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
+.ig-post:hover .ig-cap,.ig-post:focus-visible .ig-cap{opacity:1;transform:none}
+.ig-date{display:block;margin-top:4px;font:500 10px/14px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#CAE260}
+.ig-badge{position:absolute;top:8px;right:8px;padding:2px 8px;border-radius:999px;background:rgba(11,26,16,.7);font:500 10px/16px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.ig-fallback{margin-top:36px;display:flex;align-items:center;gap:16px;padding:24px 28px;text-decoration:none;color:#15281B;max-width:520px}
+.ig-fallback svg{color:#C13584;flex:none}
+.ig-fallback b{display:block;font:700 18px/24px var(--slab)}
+.ig-fallback span span{color:#4E5F51;font-size:15px}
+.ig-fallback[hidden]{display:none}
+@media (max-width:1100px){.ig-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){.ig-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ig-cap{display:none}}
+@media (hover:none){.ig-cap{display:none}}
+.donate-box .impact{background:rgba(202,226,96,.08);border-left-color:#CAE260;margin-bottom:6px}
+.donate-box .imp-t{color:#CAE260}
+.donate-box .imp-p{color:#E3EAE0}
+a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}

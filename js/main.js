@@ -348,6 +348,36 @@
     }, { passive: true });
   }
 
+  /* ---------- Instagram: latest posts, copied to this site once a day (no outside requests) ---------- */
+  (function () {
+    var grid = document.getElementById('igGrid'), fb = document.getElementById('igFallback');
+    if (!grid || !window.fetch) return;
+    fetch(grid.getAttribute('data-feed'), { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var posts = d && d.posts ? d.posts.slice(0, 6) : [];
+      if (!posts.length) return;
+      posts.forEach(function (p) {
+        var a = document.createElement('a');
+        a.className = 'ig-post'; a.href = /^https:\/\/www\.instagram\.com\//.test(p.permalink) ? p.permalink : 'https://www.instagram.com/adoptrainforest/';
+        a.target = '_blank'; a.rel = 'noopener';
+        var im = document.createElement('img');
+        im.src = 'assets/instagram/' + String(p.file).replace(/[^\w.-]/g, ''); im.alt = (p.alt || p.caption || '').slice(0, 200);
+        im.loading = 'lazy'; im.decoding = 'async'; im.width = 700; im.height = 700;
+        a.appendChild(im);
+        if (p.video) { var v = document.createElement('span'); v.className = 'ig-badge'; v.textContent = tr('ig.video'); a.appendChild(v); }
+        var c = document.createElement('span'); c.className = 'ig-cap';
+        var txt = (p.caption || '').replace(/\s+/g, ' ').trim();
+        c.textContent = txt.length > 110 ? txt.slice(0, 107).replace(/\s\S*$/, '') + '…' : txt;
+        var dt = document.createElement('span'); dt.className = 'ig-date';
+        var when = new Date(p.timestamp);
+        dt.textContent = isNaN(when) ? '' : when.toLocaleDateString(lang === 'es' ? 'es-CR' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+        c.appendChild(dt); a.appendChild(c);
+        a.setAttribute('aria-label', tr('ig.open') + ': ' + (txt.slice(0, 80) || '@adoptrainforest'));
+        grid.appendChild(a);
+      });
+      grid.hidden = false; if (fb) fb.hidden = true;
+    }).catch(function () {});
+  })();
+
   /* ---------- Adopt selector ---------- */
   function updateAdopt() {
     var btn = $('#adoptBtn'); if (!btn) return;

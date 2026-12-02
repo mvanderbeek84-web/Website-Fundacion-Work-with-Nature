@@ -1,0 +1,24 @@
+name: Instagram feed
+# Copies the latest 6 posts of @adoptrainforest (via a Behold.so JSON feed) into assets/instagram/
+# once a day, so visitors of the website never connect to Instagram or Behold themselves.
+on:
+  schedule:
+    - cron: "15 11 * * *"   # every day at 05:15 Costa Rica time
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch feed
+        run: python3 .github/scripts/instagram.py
+      - name: Commit if changed
+        run: |
+          git add assets/instagram
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "instagram-feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Instagram: latest posts"
+          git push

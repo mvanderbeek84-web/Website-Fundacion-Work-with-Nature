@@ -142,6 +142,7 @@ window.WWN_CONTENT = {
     "lib.rlead": "Research done in the reserve by students and researchers, grouped by level of education.", "lib.c1": "Secondary vocational education", "lib.c1p": "Practical training and projects by secondary vocational students.", "lib.c2": "Applied sciences", "lib.c2p": "Theses and internship reports from universities of applied sciences.", "lib.c3": "Academic research", "lib.c3p": "Theses and papers by university students and researchers.", "lib.soon": "Papers coming soon",
     "lib.page": "Reports, research and field guides",
 
+    "ig.eyebrow": "Instagram", "ig.title": "News from the forest", "ig.lead": "The latest posts from Adopt Rainforest on Instagram.", "ig.follow": "Follow on Instagram ↗", "ig.fall": "See our latest news on Instagram", "ig.video": "Video", "ig.open": "Open on Instagram",
     "part.eyebrow": "Partners", "part.title": "Working together",
     "part.lead": "We protect the forest together with universities, foundations, companies, travel organizations and our neighbors.",
     "part.l1": "Sister organization", "part.l2": "Neighboring national park", "part.l3": "Local nature guides",
@@ -153,6 +154,7 @@ window.WWN_CONTENT = {
     "don.m2": "3,100,000 m²", "don.m2l": "protected already",
     "don.choose": "How many square metres?", "don.cta": "Adopt {m} m² · €{eur}",
     "don.fine": "€2.50 per m² · via Adopt Rainforest",
+    "don.impT": "Your impact", "don.imp": "Every €2.50 protects 1 m² of rainforest, with all the animals and plants that live there. Together with thousands of others, you help preserve and grow our reserve.",
     "don.other": "[Other ways to give: bank transfer, monthly gift, company partnership.]",
 
     "con.eyebrow": "Contact", "con.title": "Get in touch",
@@ -316,6 +318,7 @@ window.WWN_CONTENT = {
     "lib.rlead": "Investigaciones realizadas en la reserva por estudiantes e investigadores, agrupadas por nivel educativo.", "lib.c1": "Educación técnica secundaria", "lib.c1p": "Prácticas y proyectos de estudiantes de educación técnica secundaria.", "lib.c2": "Ciencias aplicadas", "lib.c2p": "Tesis e informes de pasantía de universidades de ciencias aplicadas.", "lib.c3": "Investigación académica", "lib.c3p": "Tesis y artículos de estudiantes universitarios e investigadores.", "lib.soon": "Próximamente",
     "lib.page": "Informes, investigación y guías de campo",
 
+    "ig.eyebrow": "Instagram", "ig.title": "Noticias del bosque", "ig.lead": "Las publicaciones más recientes de Adopt Rainforest en Instagram.", "ig.follow": "Síganos en Instagram ↗", "ig.fall": "Vea nuestras últimas noticias en Instagram", "ig.video": "Video", "ig.open": "Abrir en Instagram",
     "part.eyebrow": "Aliados", "part.title": "Trabajamos en conjunto",
     "part.lead": "Protegemos el bosque junto con universidades, fundaciones, empresas, organizaciones de viajes y nuestros vecinos.",
     "part.l1": "Organización hermana", "part.l2": "Parque nacional vecino", "part.l3": "Guías naturalistas locales",
@@ -327,6 +330,7 @@ window.WWN_CONTENT = {
     "don.m2": "3.100.000 m²", "don.m2l": "ya protegidos",
     "don.choose": "¿Cuántos metros cuadrados?", "don.cta": "Adopte {m} m² · €{eur}",
     "don.fine": "€2,50 por m² · por medio de Adopt Rainforest",
+    "don.impT": "Su impacto", "don.imp": "Cada €2,50 protege 1 m² de bosque lluvioso, con todos los animales y plantas que viven en él. Junto con miles de personas más, usted ayuda a conservar y hacer crecer nuestra reserva.",
     "don.other": "[Otras formas de dar: transferencia, donación mensual, alianza con empresas.]",
 
     "con.eyebrow": "Contacto", "con.title": "Escríbanos",
