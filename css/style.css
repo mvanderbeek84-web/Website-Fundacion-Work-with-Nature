@@ -964,3 +964,7 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 @media (max-width:1100px){.lib-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.lib-cards{grid-template-columns:1fr;gap:14px}.lc-img{aspect-ratio:16/9}.lc-body{padding:16px 16px 18px}}
 @media (prefers-reduced-motion:reduce){.lib-card,.lc-img img,.lc-go svg{transition:none}}
+.lc-img img[src*="lib-shot"]{object-position:top center}
+.lc-kind{top:auto;bottom:14px}
+.lc-img:has(img[src*="lib-shot"])::after{display:none}
+.lc-img:has(img[src*="lib-shot"]){border-bottom:1px solid #E4DCCB;background:#F6F1E6}
