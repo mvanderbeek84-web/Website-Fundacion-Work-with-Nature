@@ -112,7 +112,8 @@ window.WWN_CONTENT = {
     "team.eyebrow": "The people", "team.title": "Our team",
     "team.n1": "Hurben", "team.r1": "Guide", "team.n2": "Memo", "team.r2": "Ranger", "team.n3": "Denis", "team.r3": "Ranger",
     "team.n4": "Gerald", "team.r4": "Guide", "team.n5": "Maarten", "team.r5": "Biologist", "team.n6": "Eric", "team.r6": "Guard",
-    "team.name": "[Name]", "team.role": "[Role]",
+    "team.n7": "Minor", "team.r7": "Board member", "team.n8": "Mathijs", "team.r8": "Biologist", "team.n9": "Matthijs", "team.r9": "Board member",
+    "team.n10": "Nico", "team.r10": "Project manager", "team.n11": "Lidia", "team.r11": "Cook", "team.n12": "Kattia", "team.r12": "Cook", "team.n13": "Hanneke", "team.r13": "Biologist",
 
     "cams.eyebrow": "Trail cameras", "cams.title": "Caught on camera", "cams.all": "All videos →",
     "vid.page": "All videos", "vid.lead": "Trail camera clips and research films, all recorded in our nature reserve. Click a video to watch it.",
@@ -310,7 +311,8 @@ window.WWN_CONTENT = {
     "team.eyebrow": "Las personas", "team.title": "Nuestro equipo",
     "team.n1": "Hurben", "team.r1": "Guía", "team.n2": "Memo", "team.r2": "Guardabosques", "team.n3": "Denis", "team.r3": "Guardabosques",
     "team.n4": "Gerald", "team.r4": "Guía", "team.n5": "Maarten", "team.r5": "Biólogo", "team.n6": "Eric", "team.r6": "Guarda",
-    "team.name": "[Nombre]", "team.role": "[Función]",
+    "team.n7": "Minor", "team.r7": "Miembro de la junta directiva", "team.n8": "Mathijs", "team.r8": "Biólogo", "team.n9": "Matthijs", "team.r9": "Miembro de la junta directiva",
+    "team.n10": "Nico", "team.r10": "Gerente de proyectos", "team.n11": "Lidia", "team.r11": "Cocinera", "team.n12": "Kattia", "team.r12": "Cocinera", "team.n13": "Hanneke", "team.r13": "Bióloga",
 
     "cams.eyebrow": "Cámaras trampa", "cams.title": "Captados por la cámara", "cams.all": "Todos los videos →",
     "vid.page": "Todos los videos", "vid.lead": "Videos de cámaras trampa y de investigación, todos grabados en nuestra reserva natural. Haga clic en un video para verlo.",
