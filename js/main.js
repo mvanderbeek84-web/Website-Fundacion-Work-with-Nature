@@ -308,6 +308,56 @@
     lb.addEventListener('click', function (e) { if (e.target === lb || e.target === $('.lb-in', lb)) closeLb(); });
   }
 
+  /* ---------- Gallery spotlight: one big photo, thumbnails, arrows, gentle auto-advance ---------- */
+  (function () {
+    var box = $('.spot'); if (!box) return;
+    var list = JSON.parse(box.getAttribute('data-gallery') || '[]'), cur = 0, timer = null, user = false, want = null;
+    var stage = $('.spot-open', box), cap = document.getElementById('spotCap'), cnt = document.getElementById('spotCount');
+    var thumbs = $$('.spot-thumb', box), strip = $('.spot-strip', box);
+    var go = function (i, dir) {
+      i = (i + list.length) % list.length; if (i === cur) return;
+      var n = list[i];
+      var im = new Image(); im.className = 'spot-img'; im.width = 1800; im.height = 1200; im.decoding = 'async';
+      im.alt = tr('gal.' + n); im.src = 'assets/img/gallery/' + n + '-l.jpg';
+      want = im;
+      var show = function () {
+        if (want !== im) return;
+        stage.appendChild(im);
+        if (im.animate && !reduce) {
+          im.animate([{ opacity: 0, transform: 'scale(1.04) translateX(' + (dir * 24) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.2,.7,.2,1)' }).onfinish = function () { if (want === im) $$('.spot-img', stage).forEach(function (x) { if (x !== im) x.remove(); }); };
+        } else if (want === im) $$('.spot-img', stage).forEach(function (x) { if (x !== im) x.remove(); });
+      };
+      if (im.decode) im.decode().then(show, show); else show();
+      cur = i; stage.setAttribute('data-gal', i);
+      cap.setAttribute('data-i18n', 'gal.' + n); cap.textContent = tr('gal.' + n);
+      cnt.textContent = (i + 1) + ' / ' + list.length;
+      thumbs.forEach(function (t, k) { t.classList.toggle('on', k === i); if (k === i) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+      var t = thumbs[i]; if (t) strip.scrollTo({ left: t.offsetLeft - strip.clientWidth / 2 + t.offsetWidth / 2, behavior: reduce ? 'auto' : 'smooth' });
+    };
+    var stop = function () { user = true; clearInterval(timer); };
+    $$('[data-spot]', box).forEach(function (b) { b.addEventListener('click', function () { stop(); var d = +b.getAttribute('data-spot'); go(cur + d, d); }); });
+    thumbs.forEach(function (t) { t.addEventListener('click', function () { stop(); var i = +t.getAttribute('data-i'); go(i, i > cur ? 1 : -1); }); });
+    box.addEventListener('keydown', function (e) {
+      if (e.target.closest('dialog')) return;
+      if (e.key === 'ArrowRight') { stop(); go(cur + 1, 1); }
+      if (e.key === 'ArrowLeft') { stop(); go(cur - 1, -1); }
+    });
+    var sx = null;
+    stage.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', function (e) { if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) { stop(); go(cur + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); } }, { passive: true });
+    /* Auto-advance every 6 s while the gallery is on screen, until the visitor takes over */
+    if (!reduce && 'IntersectionObserver' in window) {
+      var hover = false;
+      box.addEventListener('mouseenter', function () { hover = true; }); box.addEventListener('mouseleave', function () { hover = false; });
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          clearInterval(timer);
+          if (e.isIntersecting && !user) timer = setInterval(function () { if (!hover && !document.hidden && !box.contains(document.activeElement)) go(cur + 1, 1); }, 6000);
+        });
+      }, { threshold: 0.5 }).observe(box);
+    }
+  })();
+
   /* ---------- Photo gallery: click a photo to see it large ---------- */
   /* Moving ribbon: only the first photo is in the tab order; the viewer's arrows reach the rest */
   var firstTab = true;
