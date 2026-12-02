@@ -882,3 +882,10 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 #pillars,#films,#library,#instagram{background:#F6F1E6}
 #gallery,#tours,#partners{background:#ECE5D5}
 #team,#trailcams,#contact{background:#DDF3E1}
+/* Species list: plant groups, planted tag, back-to-top button */
+.sp-page{--sp-tre:#2E7A3D;--sp-pal:#7E9A2E;--sp-shr:#2A8C7C;--sp-her:#C4572B;--sp-vin:#8C5A3C;--sp-epi:#A04D86;--sp-gra:#9A7B1F;--sp-fer:#2D6A9A}
+.sp-planted{font-size:12px;color:var(--cacao);background:var(--night-800);border-radius:999px;padding:2px 8px;align-self:flex-start}
+.sp-top-btn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:var(--canopy-800);color:#fff;font:500 15px var(--sans);cursor:pointer;box-shadow:0 6px 18px rgba(21,40,27,.25)}
+.sp-top-btn:hover{background:var(--canopy-600)}
+.sp-top-btn[hidden]{display:none}
+@media(max-width:600px){.sp-top-btn{padding:0;width:48px;justify-content:center}.sp-top-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
