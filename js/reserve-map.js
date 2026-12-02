@@ -115,8 +115,11 @@
       var c = map.cameraForBounds(CR, { padding: pad() }) || { center: [-84.1, 9.7], zoom: 6.5 };
       return { center: c.center, zoom: c.zoom, pitch: 0, bearing: 0 };
     }
-    var r = map.cameraForBounds([[bb[0], bb[1]], [bb[2], bb[3]]], { padding: pad(), bearing: -28 }) || { center: centre, zoom: 14 };
-    return { center: r.center, zoom: r.zoom - 0.1, pitch: 62, bearing: -28 };
+    /* Zoom so the whole reserve fits, but always aim the camera at the middle of the reserve,
+       so it ends up in the centre of the screen (padding would push it off-centre once tilted). */
+    var m = isPhone() ? 40 : 120;
+    var r = map.cameraForBounds([[bb[0], bb[1]], [bb[2], bb[3]]], { padding: { top: m, bottom: m, left: m, right: m }, bearing: -28 }) || { zoom: 14 };
+    return { center: centre, zoom: r.zoom + 0.2, pitch: 60, bearing: -28 };
   }
   var btns = shell.querySelectorAll('[data-view]');
   function mark(name) { btns.forEach(function (b) { b.classList.toggle('is-on', b.getAttribute('data-view') === name); }); }
