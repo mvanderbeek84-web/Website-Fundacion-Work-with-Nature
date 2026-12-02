@@ -878,3 +878,7 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 /* Gallery panel back to dark forest green (like the goal panels) */
 .gal-panel{background:#0F2A16}
 .gal-panel .gal-item{background:#18361F}
+/* Section backgrounds from the design system only: paper #F6F1E6, soft fill #ECE5D5, canopy-100 #DDF3E1 */
+#pillars,#films,#library,#instagram{background:#F6F1E6}
+#gallery,#tours,#partners{background:#ECE5D5}
+#team,#trailcams,#contact{background:#DDF3E1}
