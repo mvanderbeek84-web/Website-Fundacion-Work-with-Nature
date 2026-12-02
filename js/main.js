@@ -66,6 +66,7 @@
     $$('.figs .num, .donate-figs b').forEach(function (b) { if (/^[\d,.]+\+?$/.test(b.textContent)) { var raw = b.textContent.replace(/[^\d]/g, ''); b.textContent = fmt(raw) + (/\+$/.test(b.textContent) ? '+' : ''); } });
     updateAdopt();
     renderCount(countK);
+    try { document.dispatchEvent(new CustomEvent('wwn:lang', { detail: lang })); } catch (e) {}
   }
   $$('[data-lang-toggle]').forEach(function (b) {
     b.addEventListener('click', function () {
