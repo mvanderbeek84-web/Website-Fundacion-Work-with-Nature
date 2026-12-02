@@ -39,7 +39,7 @@
     'Crypturellus boucardi': ['crypturellus.jpg', 'Trevor Van Loon', 'CC BY 4.0', 105232144],
     'Chaetura pelagica': ['chaetura-2.jpg', 'Sam Taylor', 'CC BY 4.0', 81380229],
     'Cypseloides niger': ['cypseloides.jpg', 'davidbroadland', 'CC0', 302286044],
-    'Kinosternon angustipons': ['kinosternon.jpg', 'Lasse W.', 'CC BY 4.0', 303110146]
+    'Kinosternon angustipons': ['kinosternon-2.jpg', 'm.vogel', 'CC BY-NC 4.0', 261654316]
   };
   var IMG = PLANTS ? 'assets/img/plants/' : 'assets/img/species/';
   /* Globally threatened, but planted here and not native to Costa Rica: kept in the full list, left out of the threatened overview and its count */
