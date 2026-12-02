@@ -255,7 +255,7 @@
     lb.classList.toggle('lb-portrait', !!portrait);
     lbVideo.hidden = true; lbYt.hidden = false;
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&hl=' + (document.documentElement.lang || 'en');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=0';
     f.title = lbTitle.textContent;
     f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
     f.setAttribute('allowfullscreen', '');
