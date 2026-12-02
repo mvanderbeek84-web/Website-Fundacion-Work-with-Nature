@@ -17,7 +17,7 @@
 
   if (!window.maplibregl || !D) { fail(); return; }
   var ml = window.maplibregl;
-  ml.setWorkerUrl('assets/vendor/maplibre/maplibre-gl-csp-worker.js?v=3');
+  ml.setWorkerUrl('assets/vendor/maplibre/maplibre-gl-csp-worker.js?v=5');
 
   var ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   var feat = function (f) { return { type: 'geojson', data: f }; };
@@ -26,6 +26,8 @@
   var ring = D.reserve.geometry.coordinates[0], bb = [180, 90, -180, -90];
   ring.forEach(function (p) { bb[0] = Math.min(bb[0], p[0]); bb[1] = Math.min(bb[1], p[1]); bb[2] = Math.max(bb[2], p[0]); bb[3] = Math.max(bb[3], p[1]); });
   var centre = [(bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2];
+  /* Middle of the reserve: the centre of its area (lies inside the boundary) */
+  var middle = D.middle || centre;
   var CR = [[-85.95, 8.03], [-82.55, 11.22]];   // Costa Rica
 
   var style = {
@@ -49,10 +51,10 @@
     layers: [
       { id: 'bg', type: 'background', paint: { 'background-color': '#0B110D' } },
       { id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': 0.08, 'raster-contrast': 0.06 } },
-      { id: 'barbilla-fill', type: 'fill', source: 'barbilla', paint: { 'fill-color': '#4BBC60', 'fill-opacity': 0.12 } },
-      { id: 'barbilla-line', type: 'line', source: 'barbilla', paint: { 'line-color': '#9ADCA6', 'line-width': 2, 'line-dasharray': [2, 1.5], 'line-opacity': 0.9 } },
-      { id: 'chirripo-fill', type: 'fill', source: 'chirripo', paint: { 'fill-color': '#E3B98A', 'fill-opacity': 0.1 } },
-      { id: 'chirripo-line', type: 'line', source: 'chirripo', paint: { 'line-color': '#F0CFA6', 'line-width': 2, 'line-dasharray': [1, 1.4], 'line-opacity': 0.9 } },
+      { id: 'barbilla-fill', type: 'fill', source: 'barbilla', paint: { 'fill-color': '#4BBC60', 'fill-opacity': 0.24 } },
+      { id: 'barbilla-line', type: 'line', source: 'barbilla', layout: { 'line-join': 'round' }, paint: { 'line-color': '#9ADCA6', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 1.5, 14, 3.5], 'line-dasharray': [3, 1.5] } },
+      { id: 'chirripo-fill', type: 'fill', source: 'chirripo', paint: { 'fill-color': '#E8A35C', 'fill-opacity': 0.24 } },
+      { id: 'chirripo-line', type: 'line', source: 'chirripo', layout: { 'line-join': 'round' }, paint: { 'line-color': '#F5C48A', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 1.5, 14, 3.5], 'line-dasharray': [1.5, 1.2] } },
       { id: 'roads', type: 'raster', source: 'roads', minzoom: 9, paint: { 'raster-opacity': 0.7 } },
       { id: 'places', type: 'raster', source: 'places', paint: { 'raster-opacity': 0.95 } },
       { id: 'reserve-fill', type: 'fill', source: 'reserve', paint: { 'fill-color': '#CAE260', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0.55, 13, 0.14] } },
@@ -83,11 +85,28 @@
     new ml.Marker({ element: m, anchor: anchor || 'bottom' }).setLngLat(lngLat).addTo(map);
     return m;
   }
-  var pin = marker('mk-pin', '<span class="mk-dot" aria-hidden="true"></span><span class="mk-l" data-k="map.pin"></span>', centre, 'bottom');
+  var pin = marker('mk-pin', '<span class="mk-dot" aria-hidden="true"></span><span class="mk-l" data-k="map.pin"></span>', middle, 'bottom');
   pin.setAttribute('role', 'button');
   pin.tabIndex = 0;
   pin.addEventListener('click', function () { go('reserve'); });
   pin.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go('reserve'); } });
+  /* Name labels for the national park and the indigenous territory */
+  var areaEls = {};
+  ['barbilla', 'chirripo'].forEach(function (k) {
+    if (!D.labels || !D.labels[k]) return;
+    areaEls[k] = marker('mk-area mk-area-' + k, '<span class="mk-l" data-k="' + (k === 'barbilla' ? 'map.lBarbilla' : 'map.lChirripo') + '"></span>', D.labels[k], 'center');
+  });
+  /* Keep the area names inside the map when their spot is close to the edge */
+  function keepInside() {
+    var box = el.getBoundingClientRect();
+    Object.keys(areaEls).forEach(function (k) {
+      var m = areaEls[k], r = m.getBoundingClientRect(), dx = 0;
+      if (r.left < box.left + 8) dx = box.left + 8 - r.left;
+      else if (r.right > box.right - 8) dx = box.right - 8 - r.right;
+      m.firstChild.style.transform = dx ? 'translateX(' + Math.round(dx) + 'px)' : '';
+    });
+  }
+  map.on('render', keepInside);
   var placeEls = (D.places || []).map(function (p) {
     var m = marker('mk-place', '<span class="mk-l" data-k="map.p.' + p.key + '" data-fallback="' + p.name + '"></span><span class="mk-stem" aria-hidden="true"></span>', p.lngLat, 'bottom');
     return m;
@@ -115,11 +134,14 @@
       var c = map.cameraForBounds(CR, { padding: pad() }) || { center: [-84.1, 9.7], zoom: 6.5 };
       return { center: c.center, zoom: c.zoom, pitch: 0, bearing: 0 };
     }
-    /* Zoom so the whole reserve fits, but always aim the camera at the middle of the reserve,
-       so it ends up in the centre of the screen (padding would push it off-centre once tilted). */
-    var m = isPhone() ? 40 : 120;
-    var r = map.cameraForBounds([[bb[0], bb[1]], [bb[2], bb[3]]], { padding: { top: m, bottom: m, left: m, right: m }, bearing: -28 }) || { zoom: 14 };
-    return { center: centre, zoom: r.zoom + 0.2, pitch: 60, bearing: -28 };
+    /* End like Google Earth at about 1 km eye height above the middle of the reserve,
+       looking at it from the side, with the middle of the reserve in the centre of the screen.
+       MapLibre: camera-to-centre distance = 1.5 x map height (in pixels) at its default field of view. */
+    var PITCH = 55, EYE = 1000;
+    var dist = EYE / Math.cos(PITCH * Math.PI / 180);
+    var mpp0 = 40075016.686 * Math.cos(middle[1] * Math.PI / 180) / 512;   // metres per pixel at zoom 0
+    var zoom = Math.log(1.5 * el.clientHeight * mpp0 / dist) / Math.LN2;
+    return { center: middle, zoom: zoom, pitch: PITCH, bearing: -28 };
   }
   var btns = shell.querySelectorAll('[data-view]');
   function mark(name) { btns.forEach(function (b) { b.classList.toggle('is-on', b.getAttribute('data-view') === name); }); }
@@ -127,8 +149,21 @@
     stopRotate();
     mark(name);
     var v = view(name);
+    touched = false;
+    if (name === 'reserve') map.once('moveend', function () { settle(2); });
     if (reduce) { map.jumpTo(v); return; }
     map.flyTo(Object.assign(v, { duration: name === 'reserve' ? 5200 : 3200, curve: 1.5, essential: true }, opts || {}));
+  }
+  /* With 3D terrain the ground height under the target is only known once its tiles have
+     loaded, so after the flight we nudge the view until the middle of the reserve sits
+     exactly in the centre of the screen. */
+  var touched = false;
+  function settle(tries) {
+    if (!tries || rotating || touched) return;
+    var p = map.project(middle), dx = p.x - el.clientWidth / 2, dy = p.y - el.clientHeight / 2;
+    if (Math.abs(dx) < 3 && Math.abs(dy) < 3) return;
+    map.panBy([dx, dy], { duration: reduce ? 0 : 700 });
+    map.once('moveend', function () { settle(tries - 1); });
   }
   btns.forEach(function (b) { b.addEventListener('click', function () { intro = false; go(b.getAttribute('data-view')); }); });
 
@@ -157,7 +192,7 @@
   /* (MapLibre itself cancels a running flight when a gesture starts; calling map.stop() here
      would also cancel the visitor's own drag or pinch, so we only clear our own flags.) */
   ['mousedown', 'touchstart', 'wheel'].forEach(function (ev) {
-    el.addEventListener(ev, function () { intro = false; stopRotate(); }, { passive: true });
+    el.addEventListener(ev, function () { intro = false; touched = true; stopRotate(); }, { passive: true });
   });
 
   /* ---------- Legend toggles ---------- */
@@ -172,6 +207,7 @@
       var k = cb.getAttribute('data-layer'), vis = cb.checked ? 'visible' : 'none';
       if (k === 'places') { placeEls.forEach(function (m) { m.style.display = cb.checked ? '' : 'none'; }); return; }
       if (k === 'reserve') pin.style.display = cb.checked ? '' : 'none';
+      if (areaEls[k]) areaEls[k].style.display = cb.checked ? '' : 'none';
       (groups[k] || []).forEach(function (id) { if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis); });
     });
   });
