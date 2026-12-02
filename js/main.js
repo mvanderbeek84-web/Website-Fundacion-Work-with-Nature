@@ -255,11 +255,17 @@
     lb.classList.toggle('lb-portrait', !!portrait);
     lbVideo.hidden = true; lbYt.hidden = false;
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=0';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=0&iv_load_policy=3&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
     f.title = lbTitle.textContent;
     f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
     f.setAttribute('allowfullscreen', '');
     f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    /* Our films have Spanish subtitles in the picture itself; switch YouTube's own (English) captions off */
+    f.addEventListener('load', function () {
+      var send = function (func, args) { try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: func, args: args || [] }), 'https://www.youtube-nocookie.com'); } catch (e) {} };
+      try { f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'wwn' }), 'https://www.youtube-nocookie.com'); } catch (e) {}
+      [300, 1200, 2500, 5000, 9000].forEach(function (ms) { setTimeout(function () { send('unloadModule', ['captions']); send('unloadModule', ['cc']); send('setOption', ['captions', 'track', {}]); }, ms); });
+    });
     lbYt.innerHTML = ''; lbYt.appendChild(f);
     lbOpen(lb, lbYt, $('img', btn) || btn);
     $('[data-close]', lb).focus();
