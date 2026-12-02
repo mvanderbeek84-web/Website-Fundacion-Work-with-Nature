@@ -111,7 +111,7 @@ window.WWN_CONTENT = {
     "films.f6": "Mammal activity patterns", "films.b6": "Kars Richters",
     "team.eyebrow": "The people", "team.title": "Our team",
     "team.n1": "Hurben", "team.r1": "Guide", "team.n2": "Memo", "team.r2": "Ranger", "team.n3": "Denis", "team.r3": "Ranger",
-    "team.n4": "Gerald", "team.r4": "Guide", "team.n5": "Maarten", "team.r5": "Biologist", "team.n6": "Eric", "team.r6": "Guard",
+    "team.n4": "Gerald", "team.r4": "Guide", "team.n5": "Maarten", "team.r5": "Board member", "team.n6": "Eric", "team.r6": "Guard",
     "team.n7": "Minor", "team.r7": "Board member", "team.n8": "Mathijs", "team.r8": "Biologist", "team.n9": "Matthijs", "team.r9": "Board member",
     "team.n10": "Nico", "team.r10": "Project manager", "team.n11": "Lidia", "team.r11": "Cook", "team.n12": "Kattia", "team.r12": "Cook", "team.n13": "Hanneke", "team.r13": "Biologist",
 
@@ -310,7 +310,7 @@ window.WWN_CONTENT = {
     "films.f6": "Patrones de actividad de mamíferos", "films.b6": "Kars Richters",
     "team.eyebrow": "Las personas", "team.title": "Nuestro equipo",
     "team.n1": "Hurben", "team.r1": "Guía", "team.n2": "Memo", "team.r2": "Guardabosques", "team.n3": "Denis", "team.r3": "Guardabosques",
-    "team.n4": "Gerald", "team.r4": "Guía", "team.n5": "Maarten", "team.r5": "Biólogo", "team.n6": "Eric", "team.r6": "Guarda",
+    "team.n4": "Gerald", "team.r4": "Guía", "team.n5": "Maarten", "team.r5": "Miembro de la junta directiva", "team.n6": "Eric", "team.r6": "Guarda",
     "team.n7": "Minor", "team.r7": "Miembro de la junta directiva", "team.n8": "Mathijs", "team.r8": "Biólogo", "team.n9": "Matthijs", "team.r9": "Miembro de la junta directiva",
     "team.n10": "Nico", "team.r10": "Gerente de proyectos", "team.n11": "Lidia", "team.r11": "Cocinera", "team.n12": "Kattia", "team.r12": "Cocinera", "team.n13": "Hanneke", "team.r13": "Bióloga",
 
