@@ -155,6 +155,28 @@
     track.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     update();
+    /* Phones: a "swipe" hint and one gentle nudge the first time the row comes into view */
+    if (window.matchMedia('(max-width: 800px)').matches && 'IntersectionObserver' in window) {
+      var hint = document.createElement('span');
+      hint.className = 'swipe-hint'; hint.setAttribute('aria-hidden', 'true');
+      hint.innerHTML = '<span data-i18n="c.swipe">' + tr('c.swipe') + '</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+      row.appendChild(hint);
+      var hideHint = function () { if (track.scrollLeft > 30) { hint.classList.add('gone'); track.removeEventListener('scroll', hideHint); } };
+      track.addEventListener('scroll', hideHint, { passive: true });
+      var nudged = false;
+      new IntersectionObserver(function (es, ob) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting || nudged) return;
+          nudged = true; ob.disconnect();
+          if (reduce || track.scrollLeft > 4) return;
+          setTimeout(function () {
+            track.removeEventListener('scroll', hideHint);
+            glide(70);
+            setTimeout(function () { glide(0); setTimeout(function () { track.addEventListener('scroll', hideHint, { passive: true }); }, 900); }, 560);
+          }, 500);
+        });
+      }, { threshold: 0.6 }).observe(track);
+    }
   });
 
   /* ---------- Lightbox motion: the frame grows out of the clicked tile and shrinks back into it ---------- */
@@ -267,13 +289,29 @@
     var gal = JSON.parse(galRows.getAttribute('data-gallery') || '[]'), gi = 0, galOpener = null, openGi = 0;
     var plbImg = $('#plbImg'), plbCap = $('#plbCap'), plbCount = $('#plbCount');
     var srcOf = function (f) { return typeof f === 'string' ? 'assets/img/gallery/' + f + '-l.jpg' : f[0]; };
+    var stepTok = 0;
     var showPhoto = function (i, dir) {
       gi = (i + gal.length) % gal.length;
-      var f = gal[gi], cap = tr(typeof f === 'string' ? 'gal.' + f : f[1]);
-      plbImg.src = srcOf(f); plbImg.alt = cap; plbCap.textContent = cap;
+      var f = gal[gi], cap = tr(typeof f === 'string' ? 'gal.' + f : f[1]), src = srcOf(f);
       if (plbCount) plbCount.textContent = (gi + 1) + ' / ' + gal.length;
-      if (dir && plbImg.animate) plbImg.animate([{ opacity: 0, transform: reduce ? 'none' : 'translateX(' + (dir * 28) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: reduce ? 150 : 320, easing: LB_EASE });
       [1, -1].forEach(function (d) { var im = new Image(); im.src = srcOf(gal[(gi + d + gal.length) % gal.length]); });
+      if (!dir || !plbImg.animate) { plbImg.src = src; plbImg.alt = cap; plbCap.textContent = cap; return; }
+      /* Smooth step: load the next photo first, then cross-fade and slide it over the previous one */
+      var tok = ++stepTok, pre = new Image(); pre.src = src;
+      var swap = function () {
+        if (tok !== stepTok) return;
+        var fig = plbImg.parentNode, fr = fig.getBoundingClientRect(), r = plbImg.getBoundingClientRect();
+        $$('.plb-ghost', fig).forEach(function (g) { g.remove(); });
+        var ghost = plbImg.cloneNode(false);
+        ghost.removeAttribute('id'); ghost.className = 'plb-ghost'; ghost.alt = ''; ghost.setAttribute('aria-hidden', 'true');
+        ghost.style.cssText = 'position:absolute;left:' + (r.left - fr.left) + 'px;top:' + (r.top - fr.top) + 'px;width:' + r.width + 'px;height:' + r.height + 'px;max-width:none;max-height:none;pointer-events:none';
+        fig.appendChild(ghost);
+        plbImg.src = src; plbImg.alt = cap; plbCap.textContent = cap;
+        var ms = reduce ? 200 : 620, ease = 'cubic-bezier(.45,0,.2,1)', shift = reduce ? 0 : 60;
+        ghost.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(' + (-dir * shift) + 'px) scale(.97)' }], { duration: ms, easing: ease, fill: 'forwards' }).onfinish = function () { ghost.remove(); };
+        plbImg.animate([{ opacity: 0, transform: 'translateX(' + (dir * shift) + 'px) scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: ms, easing: ease });
+      };
+      if (pre.decode) pre.decode().then(swap, swap); else { pre.onload = swap; pre.onerror = swap; }
     };
     var tileFor = function () {
       if (gi === openGi && galOpener) return $('img', galOpener) || galOpener;

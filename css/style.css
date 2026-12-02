@@ -598,3 +598,74 @@ a.cd-v:hover,a.cd-v:focus-visible{text-decoration:underline}
   .hero-fade{background:linear-gradient(0deg,var(--night-950) 10%,rgba(246,241,230,.86) 40%,rgba(246,241,230,.8) 100%)}
 }
 @media (max-width:700px){.hero-pause{top:auto;bottom:16px}}
+.photo-lb figure{position:relative}
+/* ===== Hero v3: cinematic entrance. Deep forest island, full-colour video, light text, no white wash or glow ===== */
+.hero{background:#0B1A10;color:#F6F1E6}
+.hero-photo{left:0}
+.hero-photo .hero-still,.hero-video{filter:saturate(1.28) contrast(1.08) brightness(1.04)}
+.hero-fade{background:
+  linear-gradient(90deg,rgba(11,26,16,.92) 0%,rgba(11,26,16,.78) 26%,rgba(11,26,16,.38) 46%,rgba(11,26,16,0) 62%),
+  linear-gradient(0deg,rgba(11,26,16,.85) 0%,rgba(11,26,16,0) 30%),
+  linear-gradient(180deg,rgba(11,26,16,.35) 0%,rgba(11,26,16,0) 14%)}
+.hero h1,.hero .stats dd{filter:none}
+.hero .eyebrow{color:#CAE260}
+.hero .fund{color:#A8E0B2}
+.hero h1 .name{color:#F6F1E6}
+.hero .shimmer{color:#B8E36A;background-image:linear-gradient(100deg,#9BDB6B 0%,#9BDB6B 42%,#F4FFC2 50%,#9BDB6B 58%,#9BDB6B 100%)}
+.hero .lead{color:#E3EAE0}
+.hero .stats{border-top-color:rgba(246,241,230,.22)}
+.hero .stats dd{color:#F6F1E6}
+.hero .stats dt{color:#B9C8BB}
+.hero .btn-g{background:rgba(11,26,16,.25);border-color:rgba(246,241,230,.55);color:#F6F1E6}
+.hero .btn-g:hover{border-color:#CAE260;color:#CAE260}
+.hero .motes{opacity:.8}
+/* Entrance: the forest opens from a window in the middle, settles from a slow zoom */
+@keyframes heroOpen{0%{clip-path:inset(34% 30% 34% 30% round 28px);opacity:0}12%{opacity:1}100%{clip-path:inset(0 0 0 0 round 0);opacity:1}}
+@keyframes heroSettle{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes heroFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes cueDrop{0%{transform:translateY(-100%)}60%,100%{transform:translateY(220%)}}
+.hero-photo{animation:heroOpen 1.9s cubic-bezier(.7,0,.2,1) .1s both}
+.hero-photo .hero-still,.hero-photo .hero-video{animation:heroSettle 3.2s cubic-bezier(.2,.7,.2,1) .1s both}
+.hero-fade{animation:heroFadeIn 1.4s ease 1.1s both}
+.hero-cue{position:absolute;left:50%;bottom:22px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:#E3EAE0;font:500 10px/14px var(--mono);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;animation:heroFadeIn 1s ease 2.6s both}
+.hero-cue i{display:block;width:1px;height:38px;background:rgba(246,241,230,.25);overflow:hidden;position:relative}
+.hero-cue i::after{content:"";position:absolute;left:0;top:0;width:1px;height:45%;background:#CAE260;animation:cueDrop 2.2s cubic-bezier(.6,0,.3,1) infinite}
+@media (max-width:800px){
+  .hero-fade{background:linear-gradient(0deg,rgba(11,26,16,.95) 0%,rgba(11,26,16,.82) 45%,rgba(11,26,16,.25) 75%,rgba(11,26,16,.1) 100%)}
+  .hero-cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-photo,.hero-photo .hero-still,.hero-photo .hero-video,.hero-fade,.hero-cue{animation:none}
+  .hero-cue i::after{animation:none;top:30%}
+}
+@media (max-height:820px){.hero-cue{display:none}}
+/* Subtle background per section so each one has a clear start and end */
+#pillars{background:#F6F1E6}
+#gallery{background:#EEE7D7}
+#team{background:#E6EEE2}
+#films{background:#F6F1E6;padding-top:120px}
+#tours{background:#F1E8D8}
+#trailcams{background:#E4ECE6}
+#library{background:#F6F1E6;padding-top:120px}
+#partners{background:#ECE5D4}
+#contact{background:#E6EEE2}
+#pillars{padding-bottom:96px}
+/* Phones: swipe hint on the goal rows */
+.row{position:relative}
+.swipe-hint{position:absolute;right:16px;top:-14px;z-index:4;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#15281B;color:#F6F1E6;font:500 11px/16px var(--mono);letter-spacing:.12em;text-transform:uppercase;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:opacity .4s,transform .4s;pointer-events:none}
+.swipe-hint svg{animation:swipeArrow 1.6s ease-in-out infinite}
+.swipe-hint.gone{opacity:0;transform:translateY(-6px)}
+@keyframes swipeArrow{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.swipe-hint svg{animation:none}}
+.swipe-hint{background:#CAE260;color:#15281B}
+/* Library: research reports in three categories */
+.res-cats{margin-top:56px;scroll-margin-top:110px}
+.res-h{margin:0;font:700 28px/36px var(--slab)}
+.res-lead{margin:8px 0 0;color:#4E5F51;max-width:640px}
+.res-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.res-cat{padding:28px;display:flex;flex-direction:column;gap:8px}
+.res-cat svg{color:#2E7A3D}
+.res-cat h3{margin:6px 0 0;font:700 20px/28px var(--slab)}
+.res-cat .res-p{margin:0;font-size:15px;line-height:23px;color:#4E5F51}
+.res-cat .res-soon{margin:auto 0 0;padding-top:12px;font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#2A6F38}
+@media (max-width:900px){.res-grid{grid-template-columns:1fr}}

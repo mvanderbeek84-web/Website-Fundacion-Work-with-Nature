@@ -29,7 +29,7 @@ window.WWN_CONTENT = {
     "hero.eyebrow": "Costa Rica · Caribbean lowland rainforest",
     "hero.lead": "Protecting and restoring the rainforest of Costa Rica, together with the people who live beside it.",
     "hero.cta1": "Adopt rainforest", "hero.cta2": "See what we do",
-    "hero.pause": "Pause or play the background video", "hero.alt": "A red heliconia flower in the shade of the rainforest",
+    "hero.cue": "Discover", "c.swipe": "Swipe for more", "hero.pause": "Pause or play the background video", "hero.alt": "A red heliconia flower in the shade of the rainforest",
     "stat.ha": "hectares protected", "stat.trees": "trees planted", "stat.jobs": "local jobs",
     "stat.species": "species observed", "stat.kids": "kids inspired",
 
@@ -125,7 +125,8 @@ window.WWN_CONTENT = {
     "blog.page": "All stories from the field", "blog.back": "← Back to the main page",
 
     "lib.eyebrow": "Library", "lib.title": "Reports & research", "lib.all": "Full library →",
-    "lib.d1": "Species List", "lib.d2": "Map Reserve", "lib.d3": "Research Reports",
+    "lib.d1": "Species List", "lib.d2": "Map Reserve", "lib.d3": "Research Reports", "lib.k3": "3 categories",
+    "lib.rlead": "Research done in the reserve by students and researchers, grouped by level of education.", "lib.c1": "Secondary vocational education", "lib.c1p": "Practical training and projects by secondary vocational students.", "lib.c2": "Applied sciences", "lib.c2p": "Theses and internship reports from universities of applied sciences.", "lib.c3": "Academic research", "lib.c3p": "Theses and papers by university students and researchers.", "lib.soon": "Papers coming soon",
     "lib.page": "Reports, research and field guides",
 
     "part.eyebrow": "Partners", "part.title": "Working together",
@@ -189,7 +190,7 @@ window.WWN_CONTENT = {
     "hero.eyebrow": "Costa Rica · Bosque lluvioso del Caribe",
     "hero.lead": "Protegemos y restauramos el bosque lluvioso de Costa Rica, junto con la gente que vive a su lado.",
     "hero.cta1": "Adopte bosque", "hero.cta2": "Lo que hacemos",
-    "hero.pause": "Pausar o reproducir el video de fondo", "hero.alt": "Una heliconia roja a la sombra del bosque lluvioso",
+    "hero.cue": "Descubra", "c.swipe": "Deslice para ver más", "hero.pause": "Pausar o reproducir el video de fondo", "hero.alt": "Una heliconia roja a la sombra del bosque lluvioso",
     "stat.ha": "hectáreas protegidas", "stat.trees": "árboles sembrados", "stat.jobs": "empleos locales",
     "stat.species": "especies observadas", "stat.kids": "niños inspirados",
 
@@ -285,7 +286,8 @@ window.WWN_CONTENT = {
     "blog.page": "Todas las historias desde el campo", "blog.back": "← Volver a la página principal",
 
     "lib.eyebrow": "Biblioteca", "lib.title": "Informes e investigación", "lib.all": "Biblioteca completa →",
-    "lib.d1": "Lista de especies", "lib.d2": "Mapa de la reserva", "lib.d3": "Informes de investigación",
+    "lib.d1": "Lista de especies", "lib.d2": "Mapa de la reserva", "lib.d3": "Informes de investigación", "lib.k3": "3 categorías",
+    "lib.rlead": "Investigaciones realizadas en la reserva por estudiantes e investigadores, agrupadas por nivel educativo.", "lib.c1": "Educación técnica secundaria", "lib.c1p": "Prácticas y proyectos de estudiantes de educación técnica secundaria.", "lib.c2": "Ciencias aplicadas", "lib.c2p": "Tesis e informes de pasantía de universidades de ciencias aplicadas.", "lib.c3": "Investigación académica", "lib.c3p": "Tesis y artículos de estudiantes universitarios e investigadores.", "lib.soon": "Próximamente",
     "lib.page": "Informes, investigación y guías de campo",
 
     "part.eyebrow": "Aliados", "part.title": "Trabajamos en conjunto",
