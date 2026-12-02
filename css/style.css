@@ -945,3 +945,22 @@ a.ig-post,a.ig-post .ig-cap{color:#F6F1E6}
 .res-doc .rd-t{font:600 15px/22px var(--sans)}
 .res-doc .rd-m{font:500 11px/16px var(--mono);letter-spacing:.06em;color:#4E5F51}
 @media (max-width:900px){.res-docs{grid-template-columns:1fr}}
+/* Library: four photo cards on the home page */
+.lib-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.lib-card{display:flex;flex-direction:column;border-radius:var(--r-lg);overflow:hidden;background:#FFFDF8;border:1px solid #E4DCCB;color:#15281B;text-decoration:none;transition:transform var(--t-med) var(--ease),box-shadow var(--t-med) var(--ease),border-color var(--t-med)}
+.lib-card:hover,.lib-card:focus-visible{transform:translateY(-4px);border-color:#2E7A3D;box-shadow:0 14px 32px rgba(21,40,27,.14)}
+.lc-img{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:#0F2A16}
+.lc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
+.lib-card:hover .lc-img img,.lib-card:focus-visible .lc-img img{transform:scale(1.05)}
+.lc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,26,16,.45),rgba(11,26,16,0) 45%)}
+.lc-kind{position:absolute;left:14px;top:14px;z-index:1;padding:6px 10px;border-radius:999px;background:rgba(15,42,22,.82);color:#F6F1E6;font:500 10px/14px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.lc-body{flex:1;display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px}
+.lc-n{font:500 11px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#2E7A3D}
+.lc-t{font:700 20px/26px var(--slab)}
+.lc-x{font-size:15px;line-height:23px;color:#4E5F51}
+.lc-go{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#2E7A3D}
+.lc-go svg{width:18px;height:18px;transition:transform var(--t-med) var(--ease)}
+.lib-card:hover .lc-go svg{transform:translateX(4px)}
+@media (max-width:1100px){.lib-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.lib-cards{grid-template-columns:1fr;gap:14px}.lc-img{aspect-ratio:16/9}.lc-body{padding:16px 16px 18px}}
+@media (prefers-reduced-motion:reduce){.lib-card,.lc-img img,.lc-go svg{transition:none}}
