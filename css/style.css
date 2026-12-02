@@ -751,7 +751,7 @@ a.cd-v:hover,a.cd-v:focus-visible{text-decoration:underline}
 @media (max-width:640px){
   .map-head{padding-top:40px}
   .map-lead{font-size:16px;line-height:25px}
-  .map-shell{height:72vh;min-height:440px;margin:0 calc(var(--gutter) * -1);border-radius:0;border-left:0;border-right:0}
+  .map-shell{height:72vh;height:72svh;min-height:440px;margin:0 calc(var(--gutter) * -1);border-radius:0;border-left:0;border-right:0}
   .map-panel{top:8px;left:8px;width:auto;max-width:calc(100% - 72px)}
   .map-panel-t{gap:12px}
   .map-bar{bottom:44px;gap:0}

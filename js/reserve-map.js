@@ -17,7 +17,7 @@
 
   if (!window.maplibregl || !D) { fail(); return; }
   var ml = window.maplibregl;
-  ml.setWorkerUrl('assets/vendor/maplibre/maplibre-gl-csp-worker.js');
+  ml.setWorkerUrl('assets/vendor/maplibre/maplibre-gl-csp-worker.js?v=3');
 
   var ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   var feat = function (f) { return { type: 'geojson', data: f }; };
@@ -154,8 +154,10 @@
 
   /* Stop automatic movement as soon as the visitor takes over */
   var intro = !reduce;
+  /* (MapLibre itself cancels a running flight when a gesture starts; calling map.stop() here
+     would also cancel the visitor's own drag or pinch, so we only clear our own flags.) */
   ['mousedown', 'touchstart', 'wheel'].forEach(function (ev) {
-    el.addEventListener(ev, function () { intro = false; stopRotate(); map.stop(); }, { passive: true });
+    el.addEventListener(ev, function () { intro = false; stopRotate(); }, { passive: true });
   });
 
   /* ---------- Legend toggles ---------- */
@@ -192,6 +194,13 @@
     /* Keep the credits folded into the (i) button so they do not cover the view buttons */
     var at = shell.querySelector('.maplibregl-ctrl-attrib.maplibregl-compact-show');
     if (at && isPhone()) at.classList.remove('maplibregl-compact-show');
+    /* On phones, bring the whole map into view (unless the visitor already scrolled) */
+    if (isPhone() && window.scrollY < 40) {
+      var top = shell.getBoundingClientRect().top + window.scrollY - 72;
+      var room = window.innerHeight - 72;
+      var y = shell.offsetHeight <= room ? top - (room - shell.offsetHeight) / 2 : top;
+      window.scrollTo({ top: Math.max(0, y), behavior: reduce ? 'auto' : 'smooth' });
+    }
     if (reduce) { map.jumpTo(view('reserve')); mark('reserve'); return; }
     mark('country');
     setTimeout(function () {
